@@ -1,0 +1,529 @@
+{
+  "crmDashboard": {
+    "generatedAt": "2026-07-06T12:25:00Z",
+    "organization": "GeetPay",
+    "users": [
+      {
+        "email": "atelecaller@geetpay.com",
+        "name": "A Telecaller",
+        "status": "Online",
+
+        "dashboardSummary": {
+          "todaysQueue": 8,
+          "todaysCalls": 15,
+          "pendingDocuments": 8,
+          "completedToday": 24
+        },
+
+        "productivityPulse": {
+          "callsMade": 42,
+          "connected": 28,
+          "connectedPercentage": 66,
+          "averageCallTime": "4m 12s",
+          "conversions": 3,
+          "conversionPercentage": 71
+        },
+
+        "requiresImmediateAttention": {
+          "slaBreached": 8,
+          "missingDocuments": 8,
+          "followUpsDue": 3,
+          "assignedToday": 2
+        },
+
+        "productivityToday": {
+          "callsMade": 15,
+          "connected": 10,
+          "averageCallTime": "04:36",
+          "conversions": 3,
+          "followUpsScheduled": 7
+        },
+
+        "leads": [
+          {
+            "leadId": "1783100115119",
+            "createdAt": "2026-07-03T23:05:00Z",
+
+            "customer": {
+              "customerId": "CUS10001",
+              "name": "Mantu Kumar",
+              "mobile": "7484942069",
+              "alternateMobile": "9123456789",
+              "email": "mantu.kumar@gmail.com",
+              "gender": "Male",
+              "dob": "1995-02-15",
+              "pan": "ABCDE1234F",
+              "aadhaar": "458712369852",
+              "occupation": "Private Employee",
+              "monthlyIncome": 45000,
+              "city": "Patna",
+              "state": "Bihar",
+              "address": {
+                "line1": "Ashok Nagar",
+                "line2": "Near SBI",
+                "pincode": "800020"
+              }
+            },
+
+            "source": {
+              "name": "GeetPay",
+              "campaign": "July Campaign",
+              "medium": "Website"
+            },
+
+            "loan": {
+              "loanAmount": 80000,
+              "loanType": "Payday Loan",
+              "interestRate": 18,
+              "tenureMonths": 12,
+              "status": "Pending Verification"
+            },
+
+            "nextAction": {
+              "title": "First Call Due",
+              "description": "No disposition yet",
+              "dueDate": "2026-07-03T23:20:00Z"
+            },
+
+            "sla": {
+              "status": "Breached",
+              "hoursRemaining": 0
+            },
+
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 0,
+              "pending": 8,
+              "status": "Pending",
+              "missing": [
+                "PAN Card",
+                "Aadhaar",
+                "Salary Slip",
+                "Bank Statement",
+                "Selfie",
+                "Cancelled Cheque",
+                "Address Proof",
+                "Employment ID"
+              ]
+            },
+
+            "owner": {
+              "assignedTo": "Unassigned",
+              "queue": "Intake Queue"
+            },
+
+            "callHistory": [
+              {
+                "callId": "CALL10001",
+                "date": "2026-07-03T23:08:00Z",
+                "duration": "03:41",
+                "status": "Connected",
+                "agent": "A Telecaller",
+                "disposition": "Requested Documents"
+              }
+            ],
+
+            "followUps": [
+              {
+                "followUpId": "FU1001",
+                "date": "2026-07-04T10:00:00Z",
+                "status": "Scheduled",
+                "remarks": "Collect PAN"
+              }
+            ],
+
+            "notes": [
+              {
+                "addedBy": "A Telecaller",
+                "time": "2026-07-03T23:10:00Z",
+                "note": "Customer interested."
+              }
+            ],
+
+            "timeline": [
+              {
+                "event": "Lead Created",
+                "time": "2026-07-03T23:05:00Z"
+              },
+              {
+                "event": "First Call",
+                "time": "2026-07-03T23:08:00Z"
+              }
+            ],
+
+            "actions": {
+              "view": true,
+              "call": true,
+              "uploadDocument": true,
+              "assign": true,
+              "edit": true,
+              "delete": false
+            }
+          }
+        ]
+      },
+
+      {
+        "email": "btelecaller@geetpay.com",
+        "name": "B Telecaller",
+        "dashboardSummary": {},
+        "productivityPulse": {},
+        "requiresImmediateAttention": {},
+        "productivityToday": {},
+        "leads": []
+      },
+
+      {
+        "email": "ctelecaller@geetpay.com",
+        "name": "C Telecaller",
+        "dashboardSummary": {},
+        "productivityPulse": {},
+        "requiresImmediateAttention": {},
+        "productivityToday": {},
+        "leads": []
+      },
+
+      {
+        "email": "dtelecaller@geetpay.com",
+        "name": "D Telecaller",
+        "dashboardSummary": {},
+        "productivityPulse": {},
+        "requiresImmediateAttention": {},
+        "productivityToday": {},
+        "leads": []
+      }
+    ]
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+{
+  "crmDashboard": {
+    "generatedAt": "2026-07-06T12:25:00Z",
+    "organization": "GeetPay",
+    "users": [
+      {
+        "email": "atelecaller@geetpay.com",
+        "name": "A Telecaller",
+        "status": "Online",
+        "dashboardSummary": {
+          "todaysQueue": 5,
+          "todaysCalls": 12,
+          "pendingDocuments": 3,
+          "completedToday": 9
+        },
+        "leads": [
+          {
+            "leadId": "AT10001",
+            "customer": {
+              "name": "Mantu Kumar",
+              "mobile": "7484942069",
+              "email": "mantu@gmail.com"
+            },
+            "loan": {
+              "loanAmount": 80000,
+              "status": "Pending Verification"
+            }
+          },
+          {
+            "leadId": "AT10002",
+            "customer": {
+              "name": "Ritik Singh",
+              "mobile": "9308127719",
+              "email": "ritik@gmail.com"
+            },
+            "loan": {
+              "loanAmount": 5000,
+              "status": "Documents Pending"
+            }
+          },
+          {
+            "leadId": "AT10003",
+            "customer": {
+              "name": "MD Kalam",
+              "mobile": "9975069780",
+              "email": "kalam@gmail.com"
+            },
+            "loan": {
+              "loanAmount": 11000,
+              "status": "Approved"
+            }
+          },
+          {
+            "leadId": "AT10004",
+            "customer": {
+              "name": "Jyoti Raj",
+              "mobile": "9084264555",
+              "email": "jyoti@gmail.com"
+            },
+            "loan": {
+              "loanAmount": 20000,
+              "status": "Rejected"
+            }
+          },
+          {
+            "leadId": "AT10005",
+            "customer": {
+              "name": "Ankit Verma",
+              "mobile": "9123456789",
+              "email": "ankit@gmail.com"
+            },
+            "loan": {
+              "loanAmount": 150000,
+              "status": "Under Review"
+            }
+          }
+        ]
+      },
+
+      {
+        "email": "btelecaller@geetpay.com",
+        "name": "B Telecaller",
+        "status": "Online",
+        "dashboardSummary": {
+          "todaysQueue": 5,
+          "todaysCalls": 14,
+          "pendingDocuments": 4,
+          "completedToday": 11
+        },
+        "leads": [
+          {
+            "leadId": "BT10001",
+            "customer": {
+              "name": "Rahul Sharma",
+              "mobile": "9876543210",
+              "email": "rahul@gmail.com"
+            },
+            "loan": {
+              "loanAmount": 120000,
+              "status": "Approved"
+            }
+          },
+          {
+            "leadId": "BT10002",
+            "customer": {
+              "name": "Pooja Patel",
+              "mobile": "9876501234",
+              "email": "pooja@gmail.com"
+            },
+            "loan": {
+              "loanAmount": 35000,
+              "status": "Pending"
+            }
+          },
+          {
+            "leadId": "BT10003",
+            "customer": {
+              "name": "Amit Singh",
+              "mobile": "9012345678",
+              "email": "amit@gmail.com"
+            },
+            "loan": {
+              "loanAmount": 60000,
+              "status": "Rejected"
+            }
+          },
+          {
+            "leadId": "BT10004",
+            "customer": {
+              "name": "Neha Verma",
+              "mobile": "9988776655",
+              "email": "neha@gmail.com"
+            },
+            "loan": {
+              "loanAmount": 90000,
+              "status": "Documents Pending"
+            }
+          },
+          {
+            "leadId": "BT10005",
+            "customer": {
+              "name": "Rohit Kumar",
+              "mobile": "9090909090",
+              "email": "rohit@gmail.com"
+            },
+            "loan": {
+              "loanAmount": 250000,
+              "status": "Under Review"
+            }
+          }
+        ]
+      },
+
+      {
+        "email": "ctelecaller@geetpay.com",
+        "name": "C Telecaller",
+        "status": "Online",
+        "dashboardSummary": {
+          "todaysQueue": 5,
+          "todaysCalls": 10,
+          "pendingDocuments": 2,
+          "completedToday": 8
+        },
+        "leads": [
+          {
+            "leadId": "CT10001",
+            "customer": {
+              "name": "Sneha Gupta",
+              "mobile": "9000011111",
+              "email": "sneha@gmail.com"
+            },
+            "loan": {
+              "loanAmount": 50000,
+              "status": "Approved"
+            }
+          },
+          {
+            "leadId": "CT10002",
+            "customer": {
+              "name": "Arjun Mehta",
+              "mobile": "9000022222",
+              "email": "arjun@gmail.com"
+            },
+            "loan": {
+              "loanAmount": 85000,
+              "status": "Pending"
+            }
+          },
+          {
+            "leadId": "CT10003",
+            "customer": {
+              "name": "Karan Das",
+              "mobile": "9000033333",
+              "email": "karan@gmail.com"
+            },
+            "loan": {
+              "loanAmount": 40000,
+              "status": "Rejected"
+            }
+          },
+          {
+            "leadId": "CT10004",
+            "customer": {
+              "name": "Imran Khan",
+              "mobile": "9000044444",
+              "email": "imran@gmail.com"
+            },
+            "loan": {
+              "loanAmount": 175000,
+              "status": "Documents Pending"
+            }
+          },
+          {
+            "leadId": "CT10005",
+            "customer": {
+              "name": "Nisha Jain",
+              "mobile": "9000055555",
+              "email": "nisha@gmail.com"
+            },
+            "loan": {
+              "loanAmount": 95000,
+              "status": "Under Review"
+            }
+          }
+        ]
+      },
+
+      {
+        "email": "dtelecaller@geetpay.com",
+        "name": "D Telecaller",
+        "status": "Online",
+        "dashboardSummary": {
+          "todaysQueue": 5,
+          "todaysCalls": 13,
+          "pendingDocuments": 6,
+          "completedToday": 12
+        },
+        "leads": [
+          {
+            "leadId": "DT10001",
+            "customer": {
+              "name": "Priya Nair",
+              "mobile": "9111111111",
+              "email": "priya@gmail.com"
+            },
+            "loan": {
+              "loanAmount": 70000,
+              "status": "Approved"
+            }
+          },
+          {
+            "leadId": "DT10002",
+            "customer": {
+              "name": "Vikash Kumar",
+              "mobile": "9222222222",
+              "email": "vikash@gmail.com"
+            },
+            "loan": {
+              "loanAmount": 150000,
+              "status": "Pending"
+            }
+          },
+          {
+            "leadId": "DT10003",
+            "customer": {
+              "name": "Suman Roy",
+              "mobile": "9333333333",
+              "email": "suman@gmail.com"
+            },
+            "loan": {
+              "loanAmount": 100000,
+              "status": "Rejected"
+            }
+          },
+          {
+            "leadId": "DT10004",
+            "customer": {
+              "name": "Rakesh Sharma",
+              "mobile": "9444444444",
+              "email": "rakesh@gmail.com"
+            },
+            "loan": {
+              "loanAmount": 55000,
+              "status": "Documents Pending"
+            }
+          },
+          {
+            "leadId": "DT10005",
+            "customer": {
+              "name": "Meena Kumari",
+              "mobile": "9555555555",
+              "email": "meena@gmail.com"
+            },
+            "loan": {
+              "loanAmount": 210000,
+              "status": "Under Review"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
+

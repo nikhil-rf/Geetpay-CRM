@@ -1,0 +1,5079 @@
+{
+  "crmDashboard": {
+    "generatedAt": "2026-07-06T12:25:00Z",
+    "organization": "GeetPay",
+    "users": [
+      {
+        "email": "atelecaller@geetpay.com",
+        "name": "A Telecaller",
+        "dashboardSummary": {
+          "todaysQueue": 25,
+          "todaysCalls": 18,
+          "pendingDocuments": 5,
+          "completedToday": 10
+        },
+        "productivityPulse": {
+          "callsMade": 42,
+          "connected": 28,
+          "connectedPercentage": 66,
+          "averageCallTime": "4m 12s",
+          "conversions": 3,
+          "conversionPercentage": 71
+        },
+
+        "requiresImmediateAttention": {
+          "slaBreached": 8,
+          "missingDocuments": 8,
+          "followUpsDue": 3,
+          "assignedToday": 2
+        },
+
+        "productivityToday": {
+          "callsMade": 15,
+          "connected": 10,
+          "averageCallTime": "04:36",
+          "conversions": 3,
+          "followUpsScheduled": 7
+        },
+        "leads": [
+          {
+            "leadId": "110000",
+            "createdAt": "2026-07-01T00:00:00Z",
+            "customer": {
+              "customerId": "CUS1000",
+              "name": "Mantu Kumar 1",
+              "mobile": "9516258827",
+              "alternateMobile": "8403603806",
+              "email": "mantu.kumar.1@gmail.com",
+              "gender": "Male",
+              "pan": "ABCDE0000F",
+              "aadhaar": "400000000000",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 50000,
+              "status": "Rejected"
+            },
+            "sla": {
+              "status": "Within SLA"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 0
+            },
+            "callHistory": [
+              {
+                "callId": "CALL00A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU00",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "110001",
+            "createdAt": "2026-07-02T00:00:00Z",
+            "customer": {
+              "customerId": "CUS1001",
+              "name": "Ritik Singh 1",
+              "mobile": "9763602445",
+              "alternateMobile": "8927570338",
+              "email": "ritik.singh.1@gmail.com",
+              "gender": "Female",
+              "pan": "ABCDE0001F",
+              "aadhaar": "400000000001",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 50000,
+              "status": "Pending"
+            },
+            "sla": {
+              "status": "Breached"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 1
+            },
+            "callHistory": [
+              {
+                "callId": "CALL01A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU01",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "110002",
+            "createdAt": "2026-07-03T00:00:00Z",
+            "customer": {
+              "customerId": "CUS1002",
+              "name": "MD Kalam 1",
+              "mobile": "9418004067",
+              "alternateMobile": "8686930493",
+              "email": "md.kalam.1@gmail.com",
+              "gender": "Male",
+              "pan": "ABCDE0002F",
+              "aadhaar": "400000000002",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 80000,
+              "status": "Rejected"
+            },
+            "sla": {
+              "status": "Within SLA"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 2
+            },
+            "callHistory": [
+              {
+                "callId": "CALL02A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU02",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "110003",
+            "createdAt": "2026-07-04T00:00:00Z",
+            "customer": {
+              "customerId": "CUS1003",
+              "name": "Jyoti Raj 1",
+              "mobile": "9856062047",
+              "alternateMobile": "8116534872",
+              "email": "jyoti.raj.1@gmail.com",
+              "gender": "Female",
+              "pan": "ABCDE0003F",
+              "aadhaar": "400000000003",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 5000,
+              "status": "Approved"
+            },
+            "sla": {
+              "status": "Within SLA"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 0
+            },
+            "callHistory": [
+              {
+                "callId": "CALL03A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU03",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "110004",
+            "createdAt": "2026-07-05T00:00:00Z",
+            "customer": {
+              "customerId": "CUS1004",
+              "name": "Ankit Verma 1",
+              "mobile": "9630851378",
+              "alternateMobile": "8891673622",
+              "email": "ankit.verma.1@gmail.com",
+              "gender": "Male",
+              "pan": "ABCDE0004F",
+              "aadhaar": "400000000004",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 120000,
+              "status": "Documents Pending"
+            },
+            "sla": {
+              "status": "Within SLA"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 3
+            },
+            "callHistory": [
+              {
+                "callId": "CALL04A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU04",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "110005",
+            "createdAt": "2026-07-06T00:00:00Z",
+            "customer": {
+              "customerId": "CUS1005",
+              "name": "Mantu Kumar 2",
+              "mobile": "9632584348",
+              "alternateMobile": "8253766624",
+              "email": "mantu.kumar.2@gmail.com",
+              "gender": "Female",
+              "pan": "ABCDE0005F",
+              "aadhaar": "400000000005",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 120000,
+              "status": "Documents Pending"
+            },
+            "sla": {
+              "status": "Within SLA"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 0
+            },
+            "callHistory": [
+              {
+                "callId": "CALL05A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU05",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "110006",
+            "createdAt": "2026-07-07T00:00:00Z",
+            "customer": {
+              "customerId": "CUS1006",
+              "name": "Ritik Singh 2",
+              "mobile": "9878251105",
+              "alternateMobile": "8728213369",
+              "email": "ritik.singh.2@gmail.com",
+              "gender": "Male",
+              "pan": "ABCDE0006F",
+              "aadhaar": "400000000006",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 50000,
+              "status": "Under Review"
+            },
+            "sla": {
+              "status": "Breached"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 3
+            },
+            "callHistory": [
+              {
+                "callId": "CALL06A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU06",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "110007",
+            "createdAt": "2026-07-08T00:00:00Z",
+            "customer": {
+              "customerId": "CUS1007",
+              "name": "MD Kalam 2",
+              "mobile": "9747175059",
+              "alternateMobile": "8258820986",
+              "email": "md.kalam.2@gmail.com",
+              "gender": "Female",
+              "pan": "ABCDE0007F",
+              "aadhaar": "400000000007",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 5000,
+              "status": "Under Review"
+            },
+            "sla": {
+              "status": "Within SLA"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 1
+            },
+            "callHistory": [
+              {
+                "callId": "CALL07A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU07",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "110008",
+            "createdAt": "2026-07-09T00:00:00Z",
+            "customer": {
+              "customerId": "CUS1008",
+              "name": "Jyoti Raj 2",
+              "mobile": "9317303603",
+              "alternateMobile": "8912485205",
+              "email": "jyoti.raj.2@gmail.com",
+              "gender": "Male",
+              "pan": "ABCDE0008F",
+              "aadhaar": "400000000008",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 50000,
+              "status": "Pending"
+            },
+            "sla": {
+              "status": "Within SLA"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 4
+            },
+            "callHistory": [
+              {
+                "callId": "CALL08A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU08",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "110009",
+            "createdAt": "2026-07-10T00:00:00Z",
+            "customer": {
+              "customerId": "CUS1009",
+              "name": "Ankit Verma 2",
+              "mobile": "9390067046",
+              "alternateMobile": "8915504768",
+              "email": "ankit.verma.2@gmail.com",
+              "gender": "Female",
+              "pan": "ABCDE0009F",
+              "aadhaar": "400000000009",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 80000,
+              "status": "Rejected"
+            },
+            "sla": {
+              "status": "Within SLA"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 3
+            },
+            "callHistory": [
+              {
+                "callId": "CALL09A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU09",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "110010",
+            "createdAt": "2026-07-11T00:00:00Z",
+            "customer": {
+              "customerId": "CUS1010",
+              "name": "Mantu Kumar 3",
+              "mobile": "9100150648",
+              "alternateMobile": "8885964236",
+              "email": "mantu.kumar.3@gmail.com",
+              "gender": "Male",
+              "pan": "ABCDE0010F",
+              "aadhaar": "400000000010",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 50000,
+              "status": "Approved"
+            },
+            "sla": {
+              "status": "Breached"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 6
+            },
+            "callHistory": [
+              {
+                "callId": "CALL010A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU010",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "110011",
+            "createdAt": "2026-07-12T00:00:00Z",
+            "customer": {
+              "customerId": "CUS1011",
+              "name": "Ritik Singh 3",
+              "mobile": "9195753036",
+              "alternateMobile": "8446042273",
+              "email": "ritik.singh.3@gmail.com",
+              "gender": "Female",
+              "pan": "ABCDE0011F",
+              "aadhaar": "400000000011",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 20000,
+              "status": "Under Review"
+            },
+            "sla": {
+              "status": "Within SLA"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 1
+            },
+            "callHistory": [
+              {
+                "callId": "CALL011A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU011",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "110012",
+            "createdAt": "2026-07-13T00:00:00Z",
+            "customer": {
+              "customerId": "CUS1012",
+              "name": "MD Kalam 3",
+              "mobile": "9518219494",
+              "alternateMobile": "8687152886",
+              "email": "md.kalam.3@gmail.com",
+              "gender": "Male",
+              "pan": "ABCDE0012F",
+              "aadhaar": "400000000012",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 20000,
+              "status": "Under Review"
+            },
+            "sla": {
+              "status": "Breached"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 7
+            },
+            "callHistory": [
+              {
+                "callId": "CALL012A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU012",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "110013",
+            "createdAt": "2026-07-14T00:00:00Z",
+            "customer": {
+              "customerId": "CUS1013",
+              "name": "Jyoti Raj 3",
+              "mobile": "9182637103",
+              "alternateMobile": "8371988921",
+              "email": "jyoti.raj.3@gmail.com",
+              "gender": "Female",
+              "pan": "ABCDE0013F",
+              "aadhaar": "400000000013",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 5000,
+              "status": "Documents Pending"
+            },
+            "sla": {
+              "status": "Breached"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 0
+            },
+            "callHistory": [
+              {
+                "callId": "CALL013A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU013",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "110014",
+            "createdAt": "2026-07-15T00:00:00Z",
+            "customer": {
+              "customerId": "CUS1014",
+              "name": "Ankit Verma 3",
+              "mobile": "9382259470",
+              "alternateMobile": "8400084154",
+              "email": "ankit.verma.3@gmail.com",
+              "gender": "Male",
+              "pan": "ABCDE0014F",
+              "aadhaar": "400000000014",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 5000,
+              "status": "Approved"
+            },
+            "sla": {
+              "status": "Breached"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 1
+            },
+            "callHistory": [
+              {
+                "callId": "CALL014A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU014",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "110015",
+            "createdAt": "2026-07-16T00:00:00Z",
+            "customer": {
+              "customerId": "CUS1015",
+              "name": "Mantu Kumar 4",
+              "mobile": "9436404398",
+              "alternateMobile": "8479302577",
+              "email": "mantu.kumar.4@gmail.com",
+              "gender": "Female",
+              "pan": "ABCDE0015F",
+              "aadhaar": "400000000015",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 80000,
+              "status": "Documents Pending"
+            },
+            "sla": {
+              "status": "Within SLA"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 7
+            },
+            "callHistory": [
+              {
+                "callId": "CALL015A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU015",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "110016",
+            "createdAt": "2026-07-17T00:00:00Z",
+            "customer": {
+              "customerId": "CUS1016",
+              "name": "Ritik Singh 4",
+              "mobile": "9400606707",
+              "alternateMobile": "8621475566",
+              "email": "ritik.singh.4@gmail.com",
+              "gender": "Male",
+              "pan": "ABCDE0016F",
+              "aadhaar": "400000000016",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 5000,
+              "status": "Approved"
+            },
+            "sla": {
+              "status": "Within SLA"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 5
+            },
+            "callHistory": [
+              {
+                "callId": "CALL016A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU016",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "110017",
+            "createdAt": "2026-07-18T00:00:00Z",
+            "customer": {
+              "customerId": "CUS1017",
+              "name": "MD Kalam 4",
+              "mobile": "9783377586",
+              "alternateMobile": "8754751426",
+              "email": "md.kalam.4@gmail.com",
+              "gender": "Female",
+              "pan": "ABCDE0017F",
+              "aadhaar": "400000000017",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 5000,
+              "status": "Approved"
+            },
+            "sla": {
+              "status": "Within SLA"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 6
+            },
+            "callHistory": [
+              {
+                "callId": "CALL017A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU017",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "110018",
+            "createdAt": "2026-07-19T00:00:00Z",
+            "customer": {
+              "customerId": "CUS1018",
+              "name": "Jyoti Raj 4",
+              "mobile": "9273693117",
+              "alternateMobile": "8226697949",
+              "email": "jyoti.raj.4@gmail.com",
+              "gender": "Male",
+              "pan": "ABCDE0018F",
+              "aadhaar": "400000000018",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 5000,
+              "status": "Rejected"
+            },
+            "sla": {
+              "status": "Within SLA"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 8
+            },
+            "callHistory": [
+              {
+                "callId": "CALL018A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU018",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "110019",
+            "createdAt": "2026-07-20T00:00:00Z",
+            "customer": {
+              "customerId": "CUS1019",
+              "name": "Ankit Verma 4",
+              "mobile": "9702586389",
+              "alternateMobile": "8259366886",
+              "email": "ankit.verma.4@gmail.com",
+              "gender": "Female",
+              "pan": "ABCDE0019F",
+              "aadhaar": "400000000019",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 20000,
+              "status": "Approved"
+            },
+            "sla": {
+              "status": "Breached"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 6
+            },
+            "callHistory": [
+              {
+                "callId": "CALL019A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU019",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "110020",
+            "createdAt": "2026-07-21T00:00:00Z",
+            "customer": {
+              "customerId": "CUS1020",
+              "name": "Mantu Kumar 5",
+              "mobile": "9805179593",
+              "alternateMobile": "8569348946",
+              "email": "mantu.kumar.5@gmail.com",
+              "gender": "Male",
+              "pan": "ABCDE0020F",
+              "aadhaar": "400000000020",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 20000,
+              "status": "Pending"
+            },
+            "sla": {
+              "status": "Breached"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 8
+            },
+            "callHistory": [
+              {
+                "callId": "CALL020A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU020",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "110021",
+            "createdAt": "2026-07-22T00:00:00Z",
+            "customer": {
+              "customerId": "CUS1021",
+              "name": "Ritik Singh 5",
+              "mobile": "9288753060",
+              "alternateMobile": "8766477237",
+              "email": "ritik.singh.5@gmail.com",
+              "gender": "Female",
+              "pan": "ABCDE0021F",
+              "aadhaar": "400000000021",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 20000,
+              "status": "Pending"
+            },
+            "sla": {
+              "status": "Within SLA"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 8
+            },
+            "callHistory": [
+              {
+                "callId": "CALL021A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU021",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "110022",
+            "createdAt": "2026-07-23T00:00:00Z",
+            "customer": {
+              "customerId": "CUS1022",
+              "name": "MD Kalam 5",
+              "mobile": "9665946765",
+              "alternateMobile": "8586726693",
+              "email": "md.kalam.5@gmail.com",
+              "gender": "Male",
+              "pan": "ABCDE0022F",
+              "aadhaar": "400000000022",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 50000,
+              "status": "Pending"
+            },
+            "sla": {
+              "status": "Breached"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 6
+            },
+            "callHistory": [
+              {
+                "callId": "CALL022A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU022",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "110023",
+            "createdAt": "2026-07-24T00:00:00Z",
+            "customer": {
+              "customerId": "CUS1023",
+              "name": "Jyoti Raj 5",
+              "mobile": "9355281093",
+              "alternateMobile": "8311479509",
+              "email": "jyoti.raj.5@gmail.com",
+              "gender": "Female",
+              "pan": "ABCDE0023F",
+              "aadhaar": "400000000023",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 80000,
+              "status": "Under Review"
+            },
+            "sla": {
+              "status": "Breached"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 4
+            },
+            "callHistory": [
+              {
+                "callId": "CALL023A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU023",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "110024",
+            "createdAt": "2026-07-25T00:00:00Z",
+            "customer": {
+              "customerId": "CUS1024",
+              "name": "Ankit Verma 5",
+              "mobile": "9562406841",
+              "alternateMobile": "8383180863",
+              "email": "ankit.verma.5@gmail.com",
+              "gender": "Male",
+              "pan": "ABCDE0024F",
+              "aadhaar": "400000000024",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 80000,
+              "status": "Rejected"
+            },
+            "sla": {
+              "status": "Breached"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 0
+            },
+            "callHistory": [
+              {
+                "callId": "CALL024A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU024",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "email": "btelecaller@geetpay.com",
+        "name": "B Telecaller",
+        "dashboardSummary": {
+          "todaysQueue": 25,
+          "todaysCalls": 19,
+          "pendingDocuments": 6,
+          "completedToday": 11
+        },
+        "leads": [
+          {
+            "leadId": "210000",
+            "createdAt": "2026-07-01T00:00:00Z",
+            "customer": {
+              "customerId": "CUS2000",
+              "name": "Rahul Sharma 1",
+              "mobile": "9750878637",
+              "alternateMobile": "8713507021",
+              "email": "rahul.sharma.1@gmail.com",
+              "gender": "Male",
+              "pan": "ABCDE0000F",
+              "aadhaar": "400000000000",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 120000,
+              "status": "Pending"
+            },
+            "sla": {
+              "status": "Within SLA"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 7
+            },
+            "callHistory": [
+              {
+                "callId": "CALL10A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU10",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "210001",
+            "createdAt": "2026-07-02T00:00:00Z",
+            "customer": {
+              "customerId": "CUS2001",
+              "name": "Pooja Patel 1",
+              "mobile": "9569660929",
+              "alternateMobile": "8546304375",
+              "email": "pooja.patel.1@gmail.com",
+              "gender": "Female",
+              "pan": "ABCDE0001F",
+              "aadhaar": "400000000001",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 5000,
+              "status": "Rejected"
+            },
+            "sla": {
+              "status": "Within SLA"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 6
+            },
+            "callHistory": [
+              {
+                "callId": "CALL11A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU11",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "210002",
+            "createdAt": "2026-07-03T00:00:00Z",
+            "customer": {
+              "customerId": "CUS2002",
+              "name": "Amit Singh 1",
+              "mobile": "9695974911",
+              "alternateMobile": "8842198516",
+              "email": "amit.singh.1@gmail.com",
+              "gender": "Male",
+              "pan": "ABCDE0002F",
+              "aadhaar": "400000000002",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 120000,
+              "status": "Pending"
+            },
+            "sla": {
+              "status": "Breached"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 8
+            },
+            "callHistory": [
+              {
+                "callId": "CALL12A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU12",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "210003",
+            "createdAt": "2026-07-04T00:00:00Z",
+            "customer": {
+              "customerId": "CUS2003",
+              "name": "Neha Verma 1",
+              "mobile": "9409142659",
+              "alternateMobile": "8257231086",
+              "email": "neha.verma.1@gmail.com",
+              "gender": "Female",
+              "pan": "ABCDE0003F",
+              "aadhaar": "400000000003",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 5000,
+              "status": "Pending"
+            },
+            "sla": {
+              "status": "Within SLA"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 5
+            },
+            "callHistory": [
+              {
+                "callId": "CALL13A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU13",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "210004",
+            "createdAt": "2026-07-05T00:00:00Z",
+            "customer": {
+              "customerId": "CUS2004",
+              "name": "Rohit Kumar 1",
+              "mobile": "9384335514",
+              "alternateMobile": "8371087705",
+              "email": "rohit.kumar.1@gmail.com",
+              "gender": "Male",
+              "pan": "ABCDE0004F",
+              "aadhaar": "400000000004",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 20000,
+              "status": "Approved"
+            },
+            "sla": {
+              "status": "Within SLA"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 2
+            },
+            "callHistory": [
+              {
+                "callId": "CALL14A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU14",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "210005",
+            "createdAt": "2026-07-06T00:00:00Z",
+            "customer": {
+              "customerId": "CUS2005",
+              "name": "Rahul Sharma 2",
+              "mobile": "9841980873",
+              "alternateMobile": "8284632690",
+              "email": "rahul.sharma.2@gmail.com",
+              "gender": "Female",
+              "pan": "ABCDE0005F",
+              "aadhaar": "400000000005",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 20000,
+              "status": "Documents Pending"
+            },
+            "sla": {
+              "status": "Breached"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 0
+            },
+            "callHistory": [
+              {
+                "callId": "CALL15A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU15",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "210006",
+            "createdAt": "2026-07-07T00:00:00Z",
+            "customer": {
+              "customerId": "CUS2006",
+              "name": "Pooja Patel 2",
+              "mobile": "9741645638",
+              "alternateMobile": "8905094096",
+              "email": "pooja.patel.2@gmail.com",
+              "gender": "Male",
+              "pan": "ABCDE0006F",
+              "aadhaar": "400000000006",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 80000,
+              "status": "Rejected"
+            },
+            "sla": {
+              "status": "Within SLA"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 5
+            },
+            "callHistory": [
+              {
+                "callId": "CALL16A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU16",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "210007",
+            "createdAt": "2026-07-08T00:00:00Z",
+            "customer": {
+              "customerId": "CUS2007",
+              "name": "Amit Singh 2",
+              "mobile": "9545217093",
+              "alternateMobile": "8252549712",
+              "email": "amit.singh.2@gmail.com",
+              "gender": "Female",
+              "pan": "ABCDE0007F",
+              "aadhaar": "400000000007",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 80000,
+              "status": "Under Review"
+            },
+            "sla": {
+              "status": "Within SLA"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 4
+            },
+            "callHistory": [
+              {
+                "callId": "CALL17A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU17",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "210008",
+            "createdAt": "2026-07-09T00:00:00Z",
+            "customer": {
+              "customerId": "CUS2008",
+              "name": "Neha Verma 2",
+              "mobile": "9272083549",
+              "alternateMobile": "8215501367",
+              "email": "neha.verma.2@gmail.com",
+              "gender": "Male",
+              "pan": "ABCDE0008F",
+              "aadhaar": "400000000008",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 120000,
+              "status": "Rejected"
+            },
+            "sla": {
+              "status": "Breached"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 4
+            },
+            "callHistory": [
+              {
+                "callId": "CALL18A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU18",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "210009",
+            "createdAt": "2026-07-10T00:00:00Z",
+            "customer": {
+              "customerId": "CUS2009",
+              "name": "Rohit Kumar 2",
+              "mobile": "9436919080",
+              "alternateMobile": "8995631002",
+              "email": "rohit.kumar.2@gmail.com",
+              "gender": "Female",
+              "pan": "ABCDE0009F",
+              "aadhaar": "400000000009",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 5000,
+              "status": "Approved"
+            },
+            "sla": {
+              "status": "Breached"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 0
+            },
+            "callHistory": [
+              {
+                "callId": "CALL19A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU19",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "210010",
+            "createdAt": "2026-07-11T00:00:00Z",
+            "customer": {
+              "customerId": "CUS2010",
+              "name": "Rahul Sharma 3",
+              "mobile": "9811262716",
+              "alternateMobile": "8706162817",
+              "email": "rahul.sharma.3@gmail.com",
+              "gender": "Male",
+              "pan": "ABCDE0010F",
+              "aadhaar": "400000000010",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 20000,
+              "status": "Rejected"
+            },
+            "sla": {
+              "status": "Within SLA"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 5
+            },
+            "callHistory": [
+              {
+                "callId": "CALL110A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU110",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "210011",
+            "createdAt": "2026-07-12T00:00:00Z",
+            "customer": {
+              "customerId": "CUS2011",
+              "name": "Pooja Patel 3",
+              "mobile": "9560981495",
+              "alternateMobile": "8427977211",
+              "email": "pooja.patel.3@gmail.com",
+              "gender": "Female",
+              "pan": "ABCDE0011F",
+              "aadhaar": "400000000011",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 20000,
+              "status": "Approved"
+            },
+            "sla": {
+              "status": "Within SLA"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 4
+            },
+            "callHistory": [
+              {
+                "callId": "CALL111A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU111",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "210012",
+            "createdAt": "2026-07-13T00:00:00Z",
+            "customer": {
+              "customerId": "CUS2012",
+              "name": "Amit Singh 3",
+              "mobile": "9314963711",
+              "alternateMobile": "8433532573",
+              "email": "amit.singh.3@gmail.com",
+              "gender": "Male",
+              "pan": "ABCDE0012F",
+              "aadhaar": "400000000012",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 50000,
+              "status": "Rejected"
+            },
+            "sla": {
+              "status": "Breached"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 2
+            },
+            "callHistory": [
+              {
+                "callId": "CALL112A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU112",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "210013",
+            "createdAt": "2026-07-14T00:00:00Z",
+            "customer": {
+              "customerId": "CUS2013",
+              "name": "Neha Verma 3",
+              "mobile": "9220047872",
+              "alternateMobile": "8616461784",
+              "email": "neha.verma.3@gmail.com",
+              "gender": "Female",
+              "pan": "ABCDE0013F",
+              "aadhaar": "400000000013",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 5000,
+              "status": "Pending"
+            },
+            "sla": {
+              "status": "Within SLA"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 2
+            },
+            "callHistory": [
+              {
+                "callId": "CALL113A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU113",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "210014",
+            "createdAt": "2026-07-15T00:00:00Z",
+            "customer": {
+              "customerId": "CUS2014",
+              "name": "Rohit Kumar 3",
+              "mobile": "9987128227",
+              "alternateMobile": "8766343259",
+              "email": "rohit.kumar.3@gmail.com",
+              "gender": "Male",
+              "pan": "ABCDE0014F",
+              "aadhaar": "400000000014",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 5000,
+              "status": "Documents Pending"
+            },
+            "sla": {
+              "status": "Within SLA"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 1
+            },
+            "callHistory": [
+              {
+                "callId": "CALL114A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU114",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "210015",
+            "createdAt": "2026-07-16T00:00:00Z",
+            "customer": {
+              "customerId": "CUS2015",
+              "name": "Rahul Sharma 4",
+              "mobile": "9341226409",
+              "alternateMobile": "8961980114",
+              "email": "rahul.sharma.4@gmail.com",
+              "gender": "Female",
+              "pan": "ABCDE0015F",
+              "aadhaar": "400000000015",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 80000,
+              "status": "Documents Pending"
+            },
+            "sla": {
+              "status": "Within SLA"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 7
+            },
+            "callHistory": [
+              {
+                "callId": "CALL115A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU115",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "210016",
+            "createdAt": "2026-07-17T00:00:00Z",
+            "customer": {
+              "customerId": "CUS2016",
+              "name": "Pooja Patel 4",
+              "mobile": "9760700341",
+              "alternateMobile": "8348730038",
+              "email": "pooja.patel.4@gmail.com",
+              "gender": "Male",
+              "pan": "ABCDE0016F",
+              "aadhaar": "400000000016",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 5000,
+              "status": "Under Review"
+            },
+            "sla": {
+              "status": "Within SLA"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 0
+            },
+            "callHistory": [
+              {
+                "callId": "CALL116A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU116",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "210017",
+            "createdAt": "2026-07-18T00:00:00Z",
+            "customer": {
+              "customerId": "CUS2017",
+              "name": "Amit Singh 4",
+              "mobile": "9565859903",
+              "alternateMobile": "8650762215",
+              "email": "amit.singh.4@gmail.com",
+              "gender": "Female",
+              "pan": "ABCDE0017F",
+              "aadhaar": "400000000017",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 5000,
+              "status": "Under Review"
+            },
+            "sla": {
+              "status": "Breached"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 7
+            },
+            "callHistory": [
+              {
+                "callId": "CALL117A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU117",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "210018",
+            "createdAt": "2026-07-19T00:00:00Z",
+            "customer": {
+              "customerId": "CUS2018",
+              "name": "Neha Verma 4",
+              "mobile": "9642997900",
+              "alternateMobile": "8551407828",
+              "email": "neha.verma.4@gmail.com",
+              "gender": "Male",
+              "pan": "ABCDE0018F",
+              "aadhaar": "400000000018",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 20000,
+              "status": "Approved"
+            },
+            "sla": {
+              "status": "Breached"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 2
+            },
+            "callHistory": [
+              {
+                "callId": "CALL118A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU118",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "210019",
+            "createdAt": "2026-07-20T00:00:00Z",
+            "customer": {
+              "customerId": "CUS2019",
+              "name": "Rohit Kumar 4",
+              "mobile": "9324546713",
+              "alternateMobile": "8963562863",
+              "email": "rohit.kumar.4@gmail.com",
+              "gender": "Female",
+              "pan": "ABCDE0019F",
+              "aadhaar": "400000000019",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 120000,
+              "status": "Under Review"
+            },
+            "sla": {
+              "status": "Within SLA"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 3
+            },
+            "callHistory": [
+              {
+                "callId": "CALL119A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU119",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "210020",
+            "createdAt": "2026-07-21T00:00:00Z",
+            "customer": {
+              "customerId": "CUS2020",
+              "name": "Rahul Sharma 5",
+              "mobile": "9509738774",
+              "alternateMobile": "8865207889",
+              "email": "rahul.sharma.5@gmail.com",
+              "gender": "Male",
+              "pan": "ABCDE0020F",
+              "aadhaar": "400000000020",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 5000,
+              "status": "Approved"
+            },
+            "sla": {
+              "status": "Within SLA"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 7
+            },
+            "callHistory": [
+              {
+                "callId": "CALL120A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU120",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "210021",
+            "createdAt": "2026-07-22T00:00:00Z",
+            "customer": {
+              "customerId": "CUS2021",
+              "name": "Pooja Patel 5",
+              "mobile": "9315364365",
+              "alternateMobile": "8867160844",
+              "email": "pooja.patel.5@gmail.com",
+              "gender": "Female",
+              "pan": "ABCDE0021F",
+              "aadhaar": "400000000021",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 50000,
+              "status": "Pending"
+            },
+            "sla": {
+              "status": "Within SLA"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 1
+            },
+            "callHistory": [
+              {
+                "callId": "CALL121A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU121",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "210022",
+            "createdAt": "2026-07-23T00:00:00Z",
+            "customer": {
+              "customerId": "CUS2022",
+              "name": "Amit Singh 5",
+              "mobile": "9422080999",
+              "alternateMobile": "8764525856",
+              "email": "amit.singh.5@gmail.com",
+              "gender": "Male",
+              "pan": "ABCDE0022F",
+              "aadhaar": "400000000022",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 20000,
+              "status": "Approved"
+            },
+            "sla": {
+              "status": "Within SLA"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 5
+            },
+            "callHistory": [
+              {
+                "callId": "CALL122A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU122",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "210023",
+            "createdAt": "2026-07-24T00:00:00Z",
+            "customer": {
+              "customerId": "CUS2023",
+              "name": "Neha Verma 5",
+              "mobile": "9340774641",
+              "alternateMobile": "8147666397",
+              "email": "neha.verma.5@gmail.com",
+              "gender": "Female",
+              "pan": "ABCDE0023F",
+              "aadhaar": "400000000023",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 20000,
+              "status": "Pending"
+            },
+            "sla": {
+              "status": "Breached"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 8
+            },
+            "callHistory": [
+              {
+                "callId": "CALL123A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU123",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "210024",
+            "createdAt": "2026-07-25T00:00:00Z",
+            "customer": {
+              "customerId": "CUS2024",
+              "name": "Rohit Kumar 5",
+              "mobile": "9692500264",
+              "alternateMobile": "8446801992",
+              "email": "rohit.kumar.5@gmail.com",
+              "gender": "Male",
+              "pan": "ABCDE0024F",
+              "aadhaar": "400000000024",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 80000,
+              "status": "Approved"
+            },
+            "sla": {
+              "status": "Breached"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 4
+            },
+            "callHistory": [
+              {
+                "callId": "CALL124A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU124",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "email": "ctelecaller@geetpay.com",
+        "name": "C Telecaller",
+        "dashboardSummary": {
+          "todaysQueue": 25,
+          "todaysCalls": 20,
+          "pendingDocuments": 7,
+          "completedToday": 12
+        },
+        "leads": [
+          {
+            "leadId": "310000",
+            "createdAt": "2026-07-01T00:00:00Z",
+            "customer": {
+              "customerId": "CUS3000",
+              "name": "Sneha Gupta 1",
+              "mobile": "9383745362",
+              "alternateMobile": "8272626356",
+              "email": "sneha.gupta.1@gmail.com",
+              "gender": "Male",
+              "pan": "ABCDE0000F",
+              "aadhaar": "400000000000",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 50000,
+              "status": "Under Review"
+            },
+            "sla": {
+              "status": "Breached"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 3
+            },
+            "callHistory": [
+              {
+                "callId": "CALL20A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU20",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "310001",
+            "createdAt": "2026-07-02T00:00:00Z",
+            "customer": {
+              "customerId": "CUS3001",
+              "name": "Arjun Mehta 1",
+              "mobile": "9139714553",
+              "alternateMobile": "8740187173",
+              "email": "arjun.mehta.1@gmail.com",
+              "gender": "Female",
+              "pan": "ABCDE0001F",
+              "aadhaar": "400000000001",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 5000,
+              "status": "Approved"
+            },
+            "sla": {
+              "status": "Within SLA"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 4
+            },
+            "callHistory": [
+              {
+                "callId": "CALL21A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU21",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "310002",
+            "createdAt": "2026-07-03T00:00:00Z",
+            "customer": {
+              "customerId": "CUS3002",
+              "name": "Karan Das 1",
+              "mobile": "9712869713",
+              "alternateMobile": "8599550729",
+              "email": "karan.das.1@gmail.com",
+              "gender": "Male",
+              "pan": "ABCDE0002F",
+              "aadhaar": "400000000002",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 50000,
+              "status": "Pending"
+            },
+            "sla": {
+              "status": "Within SLA"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 6
+            },
+            "callHistory": [
+              {
+                "callId": "CALL22A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU22",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "310003",
+            "createdAt": "2026-07-04T00:00:00Z",
+            "customer": {
+              "customerId": "CUS3003",
+              "name": "Imran Khan 1",
+              "mobile": "9922194529",
+              "alternateMobile": "8303706125",
+              "email": "imran.khan.1@gmail.com",
+              "gender": "Female",
+              "pan": "ABCDE0003F",
+              "aadhaar": "400000000003",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 80000,
+              "status": "Rejected"
+            },
+            "sla": {
+              "status": "Breached"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 3
+            },
+            "callHistory": [
+              {
+                "callId": "CALL23A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU23",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "310004",
+            "createdAt": "2026-07-05T00:00:00Z",
+            "customer": {
+              "customerId": "CUS3004",
+              "name": "Nisha Jain 1",
+              "mobile": "9997744558",
+              "alternateMobile": "8296852655",
+              "email": "nisha.jain.1@gmail.com",
+              "gender": "Male",
+              "pan": "ABCDE0004F",
+              "aadhaar": "400000000004",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 50000,
+              "status": "Rejected"
+            },
+            "sla": {
+              "status": "Within SLA"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 5
+            },
+            "callHistory": [
+              {
+                "callId": "CALL24A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU24",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "310005",
+            "createdAt": "2026-07-06T00:00:00Z",
+            "customer": {
+              "customerId": "CUS3005",
+              "name": "Sneha Gupta 2",
+              "mobile": "9359419857",
+              "alternateMobile": "8320848776",
+              "email": "sneha.gupta.2@gmail.com",
+              "gender": "Female",
+              "pan": "ABCDE0005F",
+              "aadhaar": "400000000005",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 50000,
+              "status": "Rejected"
+            },
+            "sla": {
+              "status": "Breached"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 5
+            },
+            "callHistory": [
+              {
+                "callId": "CALL25A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU25",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "310006",
+            "createdAt": "2026-07-07T00:00:00Z",
+            "customer": {
+              "customerId": "CUS3006",
+              "name": "Arjun Mehta 2",
+              "mobile": "9779209489",
+              "alternateMobile": "8615412074",
+              "email": "arjun.mehta.2@gmail.com",
+              "gender": "Male",
+              "pan": "ABCDE0006F",
+              "aadhaar": "400000000006",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 50000,
+              "status": "Documents Pending"
+            },
+            "sla": {
+              "status": "Breached"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 7
+            },
+            "callHistory": [
+              {
+                "callId": "CALL26A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU26",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "310007",
+            "createdAt": "2026-07-08T00:00:00Z",
+            "customer": {
+              "customerId": "CUS3007",
+              "name": "Karan Das 2",
+              "mobile": "9144420600",
+              "alternateMobile": "8709306066",
+              "email": "karan.das.2@gmail.com",
+              "gender": "Female",
+              "pan": "ABCDE0007F",
+              "aadhaar": "400000000007",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 120000,
+              "status": "Documents Pending"
+            },
+            "sla": {
+              "status": "Within SLA"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 7
+            },
+            "callHistory": [
+              {
+                "callId": "CALL27A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU27",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "310008",
+            "createdAt": "2026-07-09T00:00:00Z",
+            "customer": {
+              "customerId": "CUS3008",
+              "name": "Imran Khan 2",
+              "mobile": "9642496723",
+              "alternateMobile": "8663137722",
+              "email": "imran.khan.2@gmail.com",
+              "gender": "Male",
+              "pan": "ABCDE0008F",
+              "aadhaar": "400000000008",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 80000,
+              "status": "Documents Pending"
+            },
+            "sla": {
+              "status": "Within SLA"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 4
+            },
+            "callHistory": [
+              {
+                "callId": "CALL28A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU28",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "310009",
+            "createdAt": "2026-07-10T00:00:00Z",
+            "customer": {
+              "customerId": "CUS3009",
+              "name": "Nisha Jain 2",
+              "mobile": "9117877383",
+              "alternateMobile": "8952929093",
+              "email": "nisha.jain.2@gmail.com",
+              "gender": "Female",
+              "pan": "ABCDE0009F",
+              "aadhaar": "400000000009",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 120000,
+              "status": "Documents Pending"
+            },
+            "sla": {
+              "status": "Within SLA"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 6
+            },
+            "callHistory": [
+              {
+                "callId": "CALL29A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU29",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "310010",
+            "createdAt": "2026-07-11T00:00:00Z",
+            "customer": {
+              "customerId": "CUS3010",
+              "name": "Sneha Gupta 3",
+              "mobile": "9266261060",
+              "alternateMobile": "8345015551",
+              "email": "sneha.gupta.3@gmail.com",
+              "gender": "Male",
+              "pan": "ABCDE0010F",
+              "aadhaar": "400000000010",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 5000,
+              "status": "Approved"
+            },
+            "sla": {
+              "status": "Within SLA"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 2
+            },
+            "callHistory": [
+              {
+                "callId": "CALL210A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU210",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "310011",
+            "createdAt": "2026-07-12T00:00:00Z",
+            "customer": {
+              "customerId": "CUS3011",
+              "name": "Arjun Mehta 3",
+              "mobile": "9290288412",
+              "alternateMobile": "8769535157",
+              "email": "arjun.mehta.3@gmail.com",
+              "gender": "Female",
+              "pan": "ABCDE0011F",
+              "aadhaar": "400000000011",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 50000,
+              "status": "Approved"
+            },
+            "sla": {
+              "status": "Within SLA"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 2
+            },
+            "callHistory": [
+              {
+                "callId": "CALL211A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU211",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "310012",
+            "createdAt": "2026-07-13T00:00:00Z",
+            "customer": {
+              "customerId": "CUS3012",
+              "name": "Karan Das 3",
+              "mobile": "9686964561",
+              "alternateMobile": "8710578827",
+              "email": "karan.das.3@gmail.com",
+              "gender": "Male",
+              "pan": "ABCDE0012F",
+              "aadhaar": "400000000012",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 80000,
+              "status": "Pending"
+            },
+            "sla": {
+              "status": "Within SLA"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 6
+            },
+            "callHistory": [
+              {
+                "callId": "CALL212A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU212",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "310013",
+            "createdAt": "2026-07-14T00:00:00Z",
+            "customer": {
+              "customerId": "CUS3013",
+              "name": "Imran Khan 3",
+              "mobile": "9297408522",
+              "alternateMobile": "8918498044",
+              "email": "imran.khan.3@gmail.com",
+              "gender": "Female",
+              "pan": "ABCDE0013F",
+              "aadhaar": "400000000013",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 50000,
+              "status": "Approved"
+            },
+            "sla": {
+              "status": "Breached"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 7
+            },
+            "callHistory": [
+              {
+                "callId": "CALL213A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU213",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "310014",
+            "createdAt": "2026-07-15T00:00:00Z",
+            "customer": {
+              "customerId": "CUS3014",
+              "name": "Nisha Jain 3",
+              "mobile": "9594100958",
+              "alternateMobile": "8120758103",
+              "email": "nisha.jain.3@gmail.com",
+              "gender": "Male",
+              "pan": "ABCDE0014F",
+              "aadhaar": "400000000014",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 50000,
+              "status": "Documents Pending"
+            },
+            "sla": {
+              "status": "Breached"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 0
+            },
+            "callHistory": [
+              {
+                "callId": "CALL214A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU214",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "310015",
+            "createdAt": "2026-07-16T00:00:00Z",
+            "customer": {
+              "customerId": "CUS3015",
+              "name": "Sneha Gupta 4",
+              "mobile": "9816853707",
+              "alternateMobile": "8294000298",
+              "email": "sneha.gupta.4@gmail.com",
+              "gender": "Female",
+              "pan": "ABCDE0015F",
+              "aadhaar": "400000000015",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 5000,
+              "status": "Pending"
+            },
+            "sla": {
+              "status": "Breached"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 1
+            },
+            "callHistory": [
+              {
+                "callId": "CALL215A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU215",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "310016",
+            "createdAt": "2026-07-17T00:00:00Z",
+            "customer": {
+              "customerId": "CUS3016",
+              "name": "Arjun Mehta 4",
+              "mobile": "9473094641",
+              "alternateMobile": "8537306780",
+              "email": "arjun.mehta.4@gmail.com",
+              "gender": "Male",
+              "pan": "ABCDE0016F",
+              "aadhaar": "400000000016",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 20000,
+              "status": "Pending"
+            },
+            "sla": {
+              "status": "Breached"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 1
+            },
+            "callHistory": [
+              {
+                "callId": "CALL216A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU216",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "310017",
+            "createdAt": "2026-07-18T00:00:00Z",
+            "customer": {
+              "customerId": "CUS3017",
+              "name": "Karan Das 4",
+              "mobile": "9615302704",
+              "alternateMobile": "8240268086",
+              "email": "karan.das.4@gmail.com",
+              "gender": "Female",
+              "pan": "ABCDE0017F",
+              "aadhaar": "400000000017",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 5000,
+              "status": "Under Review"
+            },
+            "sla": {
+              "status": "Breached"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 8
+            },
+            "callHistory": [
+              {
+                "callId": "CALL217A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU217",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "310018",
+            "createdAt": "2026-07-19T00:00:00Z",
+            "customer": {
+              "customerId": "CUS3018",
+              "name": "Imran Khan 4",
+              "mobile": "9403396859",
+              "alternateMobile": "8404893373",
+              "email": "imran.khan.4@gmail.com",
+              "gender": "Male",
+              "pan": "ABCDE0018F",
+              "aadhaar": "400000000018",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 5000,
+              "status": "Documents Pending"
+            },
+            "sla": {
+              "status": "Breached"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 8
+            },
+            "callHistory": [
+              {
+                "callId": "CALL218A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU218",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "310019",
+            "createdAt": "2026-07-20T00:00:00Z",
+            "customer": {
+              "customerId": "CUS3019",
+              "name": "Nisha Jain 4",
+              "mobile": "9473510053",
+              "alternateMobile": "8574160471",
+              "email": "nisha.jain.4@gmail.com",
+              "gender": "Female",
+              "pan": "ABCDE0019F",
+              "aadhaar": "400000000019",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 80000,
+              "status": "Approved"
+            },
+            "sla": {
+              "status": "Breached"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 1
+            },
+            "callHistory": [
+              {
+                "callId": "CALL219A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU219",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "310020",
+            "createdAt": "2026-07-21T00:00:00Z",
+            "customer": {
+              "customerId": "CUS3020",
+              "name": "Sneha Gupta 5",
+              "mobile": "9503336910",
+              "alternateMobile": "8683710992",
+              "email": "sneha.gupta.5@gmail.com",
+              "gender": "Male",
+              "pan": "ABCDE0020F",
+              "aadhaar": "400000000020",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 80000,
+              "status": "Approved"
+            },
+            "sla": {
+              "status": "Within SLA"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 8
+            },
+            "callHistory": [
+              {
+                "callId": "CALL220A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU220",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "310021",
+            "createdAt": "2026-07-22T00:00:00Z",
+            "customer": {
+              "customerId": "CUS3021",
+              "name": "Arjun Mehta 5",
+              "mobile": "9944533035",
+              "alternateMobile": "8110778076",
+              "email": "arjun.mehta.5@gmail.com",
+              "gender": "Female",
+              "pan": "ABCDE0021F",
+              "aadhaar": "400000000021",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 50000,
+              "status": "Pending"
+            },
+            "sla": {
+              "status": "Breached"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 3
+            },
+            "callHistory": [
+              {
+                "callId": "CALL221A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU221",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "310022",
+            "createdAt": "2026-07-23T00:00:00Z",
+            "customer": {
+              "customerId": "CUS3022",
+              "name": "Karan Das 5",
+              "mobile": "9100680014",
+              "alternateMobile": "8112399700",
+              "email": "karan.das.5@gmail.com",
+              "gender": "Male",
+              "pan": "ABCDE0022F",
+              "aadhaar": "400000000022",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 50000,
+              "status": "Documents Pending"
+            },
+            "sla": {
+              "status": "Breached"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 0
+            },
+            "callHistory": [
+              {
+                "callId": "CALL222A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU222",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "310023",
+            "createdAt": "2026-07-24T00:00:00Z",
+            "customer": {
+              "customerId": "CUS3023",
+              "name": "Imran Khan 5",
+              "mobile": "9209299488",
+              "alternateMobile": "8371701062",
+              "email": "imran.khan.5@gmail.com",
+              "gender": "Female",
+              "pan": "ABCDE0023F",
+              "aadhaar": "400000000023",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 5000,
+              "status": "Pending"
+            },
+            "sla": {
+              "status": "Breached"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 5
+            },
+            "callHistory": [
+              {
+                "callId": "CALL223A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU223",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "310024",
+            "createdAt": "2026-07-25T00:00:00Z",
+            "customer": {
+              "customerId": "CUS3024",
+              "name": "Nisha Jain 5",
+              "mobile": "9120451250",
+              "alternateMobile": "8276602736",
+              "email": "nisha.jain.5@gmail.com",
+              "gender": "Male",
+              "pan": "ABCDE0024F",
+              "aadhaar": "400000000024",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 80000,
+              "status": "Documents Pending"
+            },
+            "sla": {
+              "status": "Within SLA"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 0
+            },
+            "callHistory": [
+              {
+                "callId": "CALL224A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU224",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "email": "dtelecaller@geetpay.com",
+        "name": "D Telecaller",
+        "dashboardSummary": {
+          "todaysQueue": 25,
+          "todaysCalls": 21,
+          "pendingDocuments": 8,
+          "completedToday": 13
+        },
+        "leads": [
+          {
+            "leadId": "410000",
+            "createdAt": "2026-07-01T00:00:00Z",
+            "customer": {
+              "customerId": "CUS4000",
+              "name": "Priya Nair 1",
+              "mobile": "9873564978",
+              "alternateMobile": "8605625397",
+              "email": "priya.nair.1@gmail.com",
+              "gender": "Male",
+              "pan": "ABCDE0000F",
+              "aadhaar": "400000000000",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 80000,
+              "status": "Under Review"
+            },
+            "sla": {
+              "status": "Within SLA"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 7
+            },
+            "callHistory": [
+              {
+                "callId": "CALL30A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU30",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "410001",
+            "createdAt": "2026-07-02T00:00:00Z",
+            "customer": {
+              "customerId": "CUS4001",
+              "name": "Vikash Kumar 1",
+              "mobile": "9747835031",
+              "alternateMobile": "8115383009",
+              "email": "vikash.kumar.1@gmail.com",
+              "gender": "Female",
+              "pan": "ABCDE0001F",
+              "aadhaar": "400000000001",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 5000,
+              "status": "Approved"
+            },
+            "sla": {
+              "status": "Within SLA"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 0
+            },
+            "callHistory": [
+              {
+                "callId": "CALL31A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU31",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "410002",
+            "createdAt": "2026-07-03T00:00:00Z",
+            "customer": {
+              "customerId": "CUS4002",
+              "name": "Suman Roy 1",
+              "mobile": "9790264071",
+              "alternateMobile": "8646620370",
+              "email": "suman.roy.1@gmail.com",
+              "gender": "Male",
+              "pan": "ABCDE0002F",
+              "aadhaar": "400000000002",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 120000,
+              "status": "Pending"
+            },
+            "sla": {
+              "status": "Breached"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 7
+            },
+            "callHistory": [
+              {
+                "callId": "CALL32A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU32",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "410003",
+            "createdAt": "2026-07-04T00:00:00Z",
+            "customer": {
+              "customerId": "CUS4003",
+              "name": "Rakesh Sharma 1",
+              "mobile": "9651452107",
+              "alternateMobile": "8733916321",
+              "email": "rakesh.sharma.1@gmail.com",
+              "gender": "Female",
+              "pan": "ABCDE0003F",
+              "aadhaar": "400000000003",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 20000,
+              "status": "Documents Pending"
+            },
+            "sla": {
+              "status": "Breached"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 5
+            },
+            "callHistory": [
+              {
+                "callId": "CALL33A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU33",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "410004",
+            "createdAt": "2026-07-05T00:00:00Z",
+            "customer": {
+              "customerId": "CUS4004",
+              "name": "Meena Kumari 1",
+              "mobile": "9301059326",
+              "alternateMobile": "8882372580",
+              "email": "meena.kumari.1@gmail.com",
+              "gender": "Male",
+              "pan": "ABCDE0004F",
+              "aadhaar": "400000000004",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 120000,
+              "status": "Rejected"
+            },
+            "sla": {
+              "status": "Breached"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 6
+            },
+            "callHistory": [
+              {
+                "callId": "CALL34A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU34",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "410005",
+            "createdAt": "2026-07-06T00:00:00Z",
+            "customer": {
+              "customerId": "CUS4005",
+              "name": "Priya Nair 2",
+              "mobile": "9316187188",
+              "alternateMobile": "8852438410",
+              "email": "priya.nair.2@gmail.com",
+              "gender": "Female",
+              "pan": "ABCDE0005F",
+              "aadhaar": "400000000005",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 80000,
+              "status": "Rejected"
+            },
+            "sla": {
+              "status": "Within SLA"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 6
+            },
+            "callHistory": [
+              {
+                "callId": "CALL35A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU35",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "410006",
+            "createdAt": "2026-07-07T00:00:00Z",
+            "customer": {
+              "customerId": "CUS4006",
+              "name": "Vikash Kumar 2",
+              "mobile": "9875631085",
+              "alternateMobile": "8265225730",
+              "email": "vikash.kumar.2@gmail.com",
+              "gender": "Male",
+              "pan": "ABCDE0006F",
+              "aadhaar": "400000000006",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 50000,
+              "status": "Rejected"
+            },
+            "sla": {
+              "status": "Breached"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 7
+            },
+            "callHistory": [
+              {
+                "callId": "CALL36A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU36",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "410007",
+            "createdAt": "2026-07-08T00:00:00Z",
+            "customer": {
+              "customerId": "CUS4007",
+              "name": "Suman Roy 2",
+              "mobile": "9325565182",
+              "alternateMobile": "8554162047",
+              "email": "suman.roy.2@gmail.com",
+              "gender": "Female",
+              "pan": "ABCDE0007F",
+              "aadhaar": "400000000007",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 20000,
+              "status": "Documents Pending"
+            },
+            "sla": {
+              "status": "Within SLA"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 5
+            },
+            "callHistory": [
+              {
+                "callId": "CALL37A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU37",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "410008",
+            "createdAt": "2026-07-09T00:00:00Z",
+            "customer": {
+              "customerId": "CUS4008",
+              "name": "Rakesh Sharma 2",
+              "mobile": "9177124045",
+              "alternateMobile": "8199434100",
+              "email": "rakesh.sharma.2@gmail.com",
+              "gender": "Male",
+              "pan": "ABCDE0008F",
+              "aadhaar": "400000000008",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 20000,
+              "status": "Approved"
+            },
+            "sla": {
+              "status": "Within SLA"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 8
+            },
+            "callHistory": [
+              {
+                "callId": "CALL38A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU38",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "410009",
+            "createdAt": "2026-07-10T00:00:00Z",
+            "customer": {
+              "customerId": "CUS4009",
+              "name": "Meena Kumari 2",
+              "mobile": "9475896843",
+              "alternateMobile": "8124029612",
+              "email": "meena.kumari.2@gmail.com",
+              "gender": "Female",
+              "pan": "ABCDE0009F",
+              "aadhaar": "400000000009",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 50000,
+              "status": "Approved"
+            },
+            "sla": {
+              "status": "Within SLA"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 0
+            },
+            "callHistory": [
+              {
+                "callId": "CALL39A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU39",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "410010",
+            "createdAt": "2026-07-11T00:00:00Z",
+            "customer": {
+              "customerId": "CUS4010",
+              "name": "Priya Nair 3",
+              "mobile": "9756111984",
+              "alternateMobile": "8516289915",
+              "email": "priya.nair.3@gmail.com",
+              "gender": "Male",
+              "pan": "ABCDE0010F",
+              "aadhaar": "400000000010",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 5000,
+              "status": "Approved"
+            },
+            "sla": {
+              "status": "Breached"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 7
+            },
+            "callHistory": [
+              {
+                "callId": "CALL310A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU310",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "410011",
+            "createdAt": "2026-07-12T00:00:00Z",
+            "customer": {
+              "customerId": "CUS4011",
+              "name": "Vikash Kumar 3",
+              "mobile": "9798832987",
+              "alternateMobile": "8543588562",
+              "email": "vikash.kumar.3@gmail.com",
+              "gender": "Female",
+              "pan": "ABCDE0011F",
+              "aadhaar": "400000000011",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 80000,
+              "status": "Pending"
+            },
+            "sla": {
+              "status": "Within SLA"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 6
+            },
+            "callHistory": [
+              {
+                "callId": "CALL311A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU311",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "410012",
+            "createdAt": "2026-07-13T00:00:00Z",
+            "customer": {
+              "customerId": "CUS4012",
+              "name": "Suman Roy 3",
+              "mobile": "9266746561",
+              "alternateMobile": "8208804371",
+              "email": "suman.roy.3@gmail.com",
+              "gender": "Male",
+              "pan": "ABCDE0012F",
+              "aadhaar": "400000000012",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 120000,
+              "status": "Documents Pending"
+            },
+            "sla": {
+              "status": "Breached"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 8
+            },
+            "callHistory": [
+              {
+                "callId": "CALL312A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU312",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "410013",
+            "createdAt": "2026-07-14T00:00:00Z",
+            "customer": {
+              "customerId": "CUS4013",
+              "name": "Rakesh Sharma 3",
+              "mobile": "9797112909",
+              "alternateMobile": "8101121747",
+              "email": "rakesh.sharma.3@gmail.com",
+              "gender": "Female",
+              "pan": "ABCDE0013F",
+              "aadhaar": "400000000013",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 5000,
+              "status": "Rejected"
+            },
+            "sla": {
+              "status": "Breached"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 8
+            },
+            "callHistory": [
+              {
+                "callId": "CALL313A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU313",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "410014",
+            "createdAt": "2026-07-15T00:00:00Z",
+            "customer": {
+              "customerId": "CUS4014",
+              "name": "Meena Kumari 3",
+              "mobile": "9337621073",
+              "alternateMobile": "8168070773",
+              "email": "meena.kumari.3@gmail.com",
+              "gender": "Male",
+              "pan": "ABCDE0014F",
+              "aadhaar": "400000000014",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 80000,
+              "status": "Documents Pending"
+            },
+            "sla": {
+              "status": "Breached"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 7
+            },
+            "callHistory": [
+              {
+                "callId": "CALL314A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU314",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "410015",
+            "createdAt": "2026-07-16T00:00:00Z",
+            "customer": {
+              "customerId": "CUS4015",
+              "name": "Priya Nair 4",
+              "mobile": "9742935498",
+              "alternateMobile": "8488062062",
+              "email": "priya.nair.4@gmail.com",
+              "gender": "Female",
+              "pan": "ABCDE0015F",
+              "aadhaar": "400000000015",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 80000,
+              "status": "Under Review"
+            },
+            "sla": {
+              "status": "Within SLA"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 1
+            },
+            "callHistory": [
+              {
+                "callId": "CALL315A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU315",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "410016",
+            "createdAt": "2026-07-17T00:00:00Z",
+            "customer": {
+              "customerId": "CUS4016",
+              "name": "Vikash Kumar 4",
+              "mobile": "9707272844",
+              "alternateMobile": "8393707686",
+              "email": "vikash.kumar.4@gmail.com",
+              "gender": "Male",
+              "pan": "ABCDE0016F",
+              "aadhaar": "400000000016",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 20000,
+              "status": "Documents Pending"
+            },
+            "sla": {
+              "status": "Breached"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 6
+            },
+            "callHistory": [
+              {
+                "callId": "CALL316A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU316",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "410017",
+            "createdAt": "2026-07-18T00:00:00Z",
+            "customer": {
+              "customerId": "CUS4017",
+              "name": "Suman Roy 4",
+              "mobile": "9954274560",
+              "alternateMobile": "8308020360",
+              "email": "suman.roy.4@gmail.com",
+              "gender": "Female",
+              "pan": "ABCDE0017F",
+              "aadhaar": "400000000017",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 20000,
+              "status": "Rejected"
+            },
+            "sla": {
+              "status": "Breached"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 0
+            },
+            "callHistory": [
+              {
+                "callId": "CALL317A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU317",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "410018",
+            "createdAt": "2026-07-19T00:00:00Z",
+            "customer": {
+              "customerId": "CUS4018",
+              "name": "Rakesh Sharma 4",
+              "mobile": "9533220422",
+              "alternateMobile": "8705245019",
+              "email": "rakesh.sharma.4@gmail.com",
+              "gender": "Male",
+              "pan": "ABCDE0018F",
+              "aadhaar": "400000000018",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 50000,
+              "status": "Documents Pending"
+            },
+            "sla": {
+              "status": "Within SLA"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 5
+            },
+            "callHistory": [
+              {
+                "callId": "CALL318A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU318",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "410019",
+            "createdAt": "2026-07-20T00:00:00Z",
+            "customer": {
+              "customerId": "CUS4019",
+              "name": "Meena Kumari 4",
+              "mobile": "9113368732",
+              "alternateMobile": "8910094934",
+              "email": "meena.kumari.4@gmail.com",
+              "gender": "Female",
+              "pan": "ABCDE0019F",
+              "aadhaar": "400000000019",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 120000,
+              "status": "Under Review"
+            },
+            "sla": {
+              "status": "Within SLA"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 7
+            },
+            "callHistory": [
+              {
+                "callId": "CALL319A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU319",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "410020",
+            "createdAt": "2026-07-21T00:00:00Z",
+            "customer": {
+              "customerId": "CUS4020",
+              "name": "Priya Nair 5",
+              "mobile": "9126717913",
+              "alternateMobile": "8162199450",
+              "email": "priya.nair.5@gmail.com",
+              "gender": "Male",
+              "pan": "ABCDE0020F",
+              "aadhaar": "400000000020",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 80000,
+              "status": "Documents Pending"
+            },
+            "sla": {
+              "status": "Breached"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 8
+            },
+            "callHistory": [
+              {
+                "callId": "CALL320A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU320",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "410021",
+            "createdAt": "2026-07-22T00:00:00Z",
+            "customer": {
+              "customerId": "CUS4021",
+              "name": "Vikash Kumar 5",
+              "mobile": "9284236479",
+              "alternateMobile": "8885254453",
+              "email": "vikash.kumar.5@gmail.com",
+              "gender": "Female",
+              "pan": "ABCDE0021F",
+              "aadhaar": "400000000021",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 5000,
+              "status": "Under Review"
+            },
+            "sla": {
+              "status": "Within SLA"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 1
+            },
+            "callHistory": [
+              {
+                "callId": "CALL321A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU321",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "410022",
+            "createdAt": "2026-07-23T00:00:00Z",
+            "customer": {
+              "customerId": "CUS4022",
+              "name": "Suman Roy 5",
+              "mobile": "9762225045",
+              "alternateMobile": "8556463276",
+              "email": "suman.roy.5@gmail.com",
+              "gender": "Male",
+              "pan": "ABCDE0022F",
+              "aadhaar": "400000000022",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 50000,
+              "status": "Pending"
+            },
+            "sla": {
+              "status": "Within SLA"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 4
+            },
+            "callHistory": [
+              {
+                "callId": "CALL322A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU322",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "410023",
+            "createdAt": "2026-07-24T00:00:00Z",
+            "customer": {
+              "customerId": "CUS4023",
+              "name": "Rakesh Sharma 5",
+              "mobile": "9325851186",
+              "alternateMobile": "8595867235",
+              "email": "rakesh.sharma.5@gmail.com",
+              "gender": "Female",
+              "pan": "ABCDE0023F",
+              "aadhaar": "400000000023",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 5000,
+              "status": "Documents Pending"
+            },
+            "sla": {
+              "status": "Within SLA"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 2
+            },
+            "callHistory": [
+              {
+                "callId": "CALL323A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU323",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          },
+          {
+            "leadId": "410024",
+            "createdAt": "2026-07-25T00:00:00Z",
+            "customer": {
+              "customerId": "CUS4024",
+              "name": "Meena Kumari 5",
+              "mobile": "9405519462",
+              "alternateMobile": "8155475903",
+              "email": "meena.kumari.5@gmail.com",
+              "gender": "Male",
+              "pan": "ABCDE0024F",
+              "aadhaar": "400000000024",
+              "city": "Patna",
+              "state": "Bihar"
+            },
+            "loan": {
+              "loanAmount": 80000,
+              "status": "Documents Pending"
+            },
+            "sla": {
+              "status": "Breached"
+            },
+            "documents": {
+              "totalRequired": 8,
+              "uploaded": 3
+            },
+            "callHistory": [
+              {
+                "callId": "CALL324A",
+                "duration": "03:20",
+                "status": "Connected"
+              }
+            ],
+            "followUps": [
+              {
+                "followUpId": "FU324",
+                "status": "Scheduled"
+              }
+            ],
+            "notes": [
+              {
+                "note": "Dummy note"
+              }
+            ],
+            "timeline": [
+              {
+                "event": "Lead Created"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
