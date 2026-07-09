@@ -28,12 +28,12 @@ import {
 } from "./leadStats.js";
 
 // ---------------------------------------------------------------------------
-// Real fixtures â€” derived from leads.json, never duplicated or hardcoded
+// Real fixtures — derived from leads.json, never duplicated or hardcoded
 // ---------------------------------------------------------------------------
 
-const realUser   = getActiveUser(crmData);
-const realLeads  = getLeads(realUser);
-const realLead   = realLeads[0]; // May be undefined if JSON has no leads
+const realUser = getActiveUser(crmData);
+const realLeads = getLeads(realUser);
+const realLead = realLeads[0]; // May be undefined if JSON has no leads
 
 // ---------------------------------------------------------------------------
 // getActiveUser
@@ -106,7 +106,7 @@ describe("getProductivityPulse", () => {
   });
 
   it("values match what is stored in leads.json", () => {
-    const p   = getProductivityPulse(realUser);
+    const p = getProductivityPulse(realUser);
     const raw = realUser.productivityPulse;
     expect(p.callsMade).toBe(raw.callsMade ?? 0);
     expect(p.connected).toBe(raw.connected ?? 0);
@@ -137,7 +137,7 @@ describe("getRequiresAttention", () => {
   });
 
   it("values match what is stored in leads.json", () => {
-    const a   = getRequiresAttention(realUser);
+    const a = getRequiresAttention(realUser);
     const raw = realUser.requiresImmediateAttention;
     expect(a.slaBreached).toBe(raw.slaBreached ?? 0);
     expect(a.missingDocuments).toBe(raw.missingDocuments ?? 0);
@@ -167,7 +167,7 @@ describe("getProductivityToday", () => {
   });
 
   it("values match what is stored in leads.json", () => {
-    const t   = getProductivityToday(realUser);
+    const t = getProductivityToday(realUser);
     const raw = realUser.productivityToday;
     expect(t.callsMade).toBe(raw.callsMade ?? 0);
     expect(t.connected).toBe(raw.connected ?? 0);
@@ -201,7 +201,7 @@ describe("getLeads", () => {
 });
 
 // ---------------------------------------------------------------------------
-// deriveFilterCounts â€” operate on the real leads array
+// deriveFilterCounts — operate on the real leads array
 // ---------------------------------------------------------------------------
 
 describe("deriveFilterCounts", () => {
@@ -246,7 +246,7 @@ describe("deriveFilterCounts", () => {
 });
 
 // ---------------------------------------------------------------------------
-// filterLeads â€” operate on the real leads array
+// filterLeads — operate on the real leads array
 // ---------------------------------------------------------------------------
 
 describe("filterLeads", () => {
@@ -298,7 +298,7 @@ describe("filterLeads", () => {
 
 describe("paginate", () => {
   // Use a plain numeric array for pure pagination logic testing
-  // (no lead data needed â€” this tests only the slicing math)
+  // (no lead data needed — this tests only the slicing math)
   const items = [10, 20, 30, 40, 50];
 
   it("returns correct slice for page 1 with pageSize 2", () => {
@@ -357,16 +357,16 @@ describe("formatCurrency", () => {
     expect(result).toMatch(/80,000/);
   });
 
-  it("returns 'â€”' for null", () => {
-    expect(formatCurrency(null)).toBe("â€”");
+  it("returns '—' for null", () => {
+    expect(formatCurrency(null)).toBe("—");
   });
 
-  it("returns 'â€”' for undefined", () => {
-    expect(formatCurrency(undefined)).toBe("â€”");
+  it("returns '—' for undefined", () => {
+    expect(formatCurrency(undefined)).toBe("—");
   });
 
-  it("returns 'â€”' for NaN", () => {
-    expect(formatCurrency(NaN)).toBe("â€”");
+  it("returns '—' for NaN", () => {
+    expect(formatCurrency(NaN)).toBe("—");
   });
 });
 
@@ -380,15 +380,15 @@ describe("formatDateTime", () => {
     const result = formatDateTime(realLead.createdAt);
     expect(typeof result).toBe("string");
     expect(result.length).toBeGreaterThan(0);
-    expect(result).not.toBe("â€”");
+    expect(result).not.toBe("—");
   });
 
-  it("returns 'â€”' for null", () => {
-    expect(formatDateTime(null)).toBe("â€”");
+  it("returns '—' for null", () => {
+    expect(formatDateTime(null)).toBe("—");
   });
 
-  it("returns 'â€”' for empty string", () => {
-    expect(formatDateTime("")).toBe("â€”");
+  it("returns '—' for empty string", () => {
+    expect(formatDateTime("")).toBe("—");
   });
 });
 
@@ -430,7 +430,7 @@ describe("nameToHue", () => {
     expect(hue).toBeLessThan(360);
   });
 
-  it("is deterministic â€” same input always returns same hue", () => {
+  it("is deterministic — same input always returns same hue", () => {
     const name = "Mantu Kumar";
     expect(nameToHue(name)).toBe(nameToHue(name));
   });
@@ -466,7 +466,7 @@ describe("shortLoanType", () => {
 });
 
 // ---------------------------------------------------------------------------
-// derivePriority â€” tested against the real lead from the JSON
+// derivePriority — tested against the real lead from the JSON
 // ---------------------------------------------------------------------------
 
 describe("derivePriority", () => {

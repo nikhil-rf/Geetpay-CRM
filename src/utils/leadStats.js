@@ -239,7 +239,7 @@ export function paginate(items, page, pageSize) {
  * @returns {string}
  */
 export function formatCurrency(amount) {
-  if (amount == null || isNaN(amount)) return "â€”";
+  if (amount == null || isNaN(amount)) return "—";
   return new Intl.NumberFormat("en-IN", {
     style: "currency",
     currency: "INR",
@@ -254,7 +254,7 @@ export function formatCurrency(amount) {
  * @returns {string}
  */
 export function formatDateTime(iso) {
-  if (!iso) return "â€”";
+  if (!iso) return "—";
   try {
     return new Intl.DateTimeFormat("en-IN", {
       day: "numeric",

@@ -1,4 +1,4 @@
-﻿import React, { useState, useMemo, useCallback } from "react";
+import React, { useState, useMemo, useCallback } from "react";
 import PropTypes from "prop-types";
 
 import TableHeader from "./TableHeader.jsx";
@@ -13,19 +13,18 @@ import { deriveFilterCounts, filterLeads, paginate } from "../../utils/leadStats
 const PAGE_SIZE = 4;
 
 /**
- * LeadTable â€” owns all search / filter / pagination / selection state.
+ * LeadTable  owns all search / filter / pagination / selection state.
  * Renders the filter bar, table, and pagination footer.
  *
  * @param {Array} leads - raw leads array from getLeads()
  */
 export default function LeadTable({ leads }) {
-  // â”€â”€ state â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+  //  state
   const [activeChip, setActiveChip] = useState("all");
   const [searchQuery, setSearchQuery] = useState("");
   const [currentPage, setCurrentPage] = useState(1);
-  const [selectedIds, setSelectedIds] = useState(new Set());
 
-  // â”€â”€ derived data â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+  // derived data
   const filterCounts = useMemo(() => deriveFilterCounts(leads), [leads]);
 
   const filteredLeads = useMemo(
@@ -43,58 +42,17 @@ export default function LeadTable({ leads }) {
   const handleChipChange = useCallback((key) => {
     setActiveChip(key);
     setCurrentPage(1);
-    setSelectedIds(new Set());
   }, []);
 
   const handleSearchChange = useCallback((q) => {
     setSearchQuery(q);
     setCurrentPage(1);
-    setSelectedIds(new Set());
   }, []);
 
-  // â”€â”€ selection â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
-  const pageIds = useMemo(
-    () => new Set(pageItems.map((l) => l.leadId)),
-    [pageItems]
-  );
-
-  const allChecked =
-    pageItems.length > 0 && pageItems.every((l) => selectedIds.has(l.leadId));
-
-  const indeterminate =
-    !allChecked && pageItems.some((l) => selectedIds.has(l.leadId));
-
-  const handleCheckAll = useCallback(
-    (checked) => {
-      setSelectedIds((prev) => {
-        const next = new Set(prev);
-        if (checked) {
-          pageIds.forEach((id) => next.add(id));
-        } else {
-          pageIds.forEach((id) => next.delete(id));
-        }
-        return next;
-      });
-    },
-    [pageIds]
-  );
-
-  const handleCheck = useCallback((leadId, checked) => {
-    setSelectedIds((prev) => {
-      const next = new Set(prev);
-      if (checked) {
-        next.add(leadId);
-      } else {
-        next.delete(leadId);
-      }
-      return next;
-    });
-  }, []);
-
-  // â”€â”€ render â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+  //  render 
   return (
     <div className="flex flex-col gap-0">
-      {/* â”€â”€ Filter bar â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */}
+      {/*  Filter bar  */}
       <div className="flex flex-wrap items-center justify-between gap-3 pb-3">
         <FilterChips
           counts={filterCounts}
@@ -107,17 +65,13 @@ export default function LeadTable({ leads }) {
         </div>
       </div>
 
-      {/* â”€â”€ Table container â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */}
+      {/*  Table container  */}
       <div className="overflow-x-auto rounded-xl border border-zinc-200 bg-white shadow-sm dark:border-zinc-700 dark:bg-zinc-800">
         <table
           className="min-w-full border-collapse text-left"
           aria-label="Leads table"
         >
-          <TableHeader
-            allChecked={allChecked}
-            indeterminate={indeterminate}
-            onCheckAll={handleCheckAll}
-          />
+          <TableHeader />
           <tbody>
             {pageItems.length === 0 ? (
               <EmptyState query={searchQuery} chip={activeChip} />
@@ -126,15 +80,13 @@ export default function LeadTable({ leads }) {
                 <LeadRow
                   key={lead.leadId}
                   lead={lead}
-                  checked={selectedIds.has(lead.leadId)}
-                  onCheck={handleCheck}
                 />
               ))
             )}
           </tbody>
         </table>
 
-        {/* â”€â”€ Pagination footer â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */}
+        {/* Pagination footer  */}
         <Pagination
           currentPage={safePage}
           totalPages={totalPages}

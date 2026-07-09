@@ -1,8 +1,10 @@
-﻿import './App.css'
+import './App.css'
 import { ThemeProvider } from './context/ThemeContext.jsx'
+import { Routes, Route } from 'react-router-dom'
 import Sidebar from './components/layout/Sidebar.jsx'
 import Topbar from './components/layout/Topbar.jsx'
 import LeadManagementPage from './pages/LeadManagementPage.jsx'
+import ViewLeadPage from './pages/ViewLeadPage.jsx'
 
 function App() {
   return (
@@ -19,7 +21,10 @@ function App() {
             id="main-content"
             aria-label="Main content"
           >
-            <LeadManagementPage />
+            <Routes>
+              <Route path="/" element={<LeadManagementPage />} />
+              <Route path="/leads/:leadId" element={<ViewLeadPage />} />
+            </Routes>
           </main>
         </div>
       </div>

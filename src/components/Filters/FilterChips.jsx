@@ -15,7 +15,7 @@ const CHIP_DEFS = [
 ];
 
 /**
- * FilterChips â€” horizontal row of filter chips.
+ * FilterChips  horizontal row of filter chips.
  * The active chip is solid blue; others are ghost/outlined.
  *
  * @param {Object}   counts   - result of deriveFilterCounts()

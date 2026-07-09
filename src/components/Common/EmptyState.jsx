@@ -3,7 +3,7 @@ import PropTypes from "prop-types";
 import { Search } from "lucide-react";
 
 /**
- * EmptyState â€” shown when no leads match the active search / filter.
+ * EmptyState  shown when no leads match the active search / filter.
  */
 export default function EmptyState({ query, chip }) {
   const isSearch = Boolean(query?.trim());

@@ -1,6 +1,7 @@
-﻿import React, { memo } from "react";
+import React, { memo } from "react";
 import PropTypes from "prop-types";
 import { Eye, Phone, FileUp, Trash2 } from "lucide-react";
+import { useNavigate } from "react-router-dom";
 
 import Badge from "../Common/Badge.jsx";
 import StatusChip from "../Common/StatusChip.jsx";
@@ -34,30 +35,35 @@ function priorityChip(priority) {
   );
 }
 
-function ownerBadge(assignedTo) {
-  if (!assignedTo || assignedTo === "Unassigned") {
-    return <Badge variant="blue">New</Badge>;
-  }
-  return null;
-}
+const updateLeadStatus = async (leadId, status) => {
+  // Call your API
+  await axios.patch(`/api/leads/${leadId}`, { status });
+
+  // Update local state
+  setLeads((prev) =>
+    prev.map((lead) =>
+      lead.id === leadId ? { ...lead, status } : lead
+    )
+  );
+};
 
 // ---------------------------------------------------------------------------
 // LeadRow
 // ---------------------------------------------------------------------------
 
 /**
- * LeadRow â€” renders one `<tr>` for a single lead.
+ * LeadRow  renders one `<tr>` for a single lead.
  *
  * @param {Object}   lead      - raw lead object from leads.json
  * @param {boolean}  checked   - whether this row's checkbox is ticked
  * @param {Function} onCheck   - called with (leadId, boolean)
  */
-function LeadRow({ lead, checked, onCheck }) {
+function LeadRow({ lead }) {
+  const navigate = useNavigate();
   const {
     leadId,
     createdAt,
     customer,
-    source,
     loan,
     nextAction,
     sla,
@@ -75,20 +81,9 @@ function LeadRow({ lead, checked, onCheck }) {
       className={[
         "group border-b border-zinc-100 transition-colors dark:border-zinc-700",
         "hover:bg-blue-50/40 dark:hover:bg-blue-900/20",
-        checked ? "bg-blue-50/60 dark:bg-blue-900/30" : "bg-white dark:bg-zinc-800",
+        "bg-white dark:bg-zinc-800",
       ].join(" ")}
     >
-      {/* Checkbox */}
-      <td className="w-10 px-3 py-3">
-        <input
-          type="checkbox"
-          checked={checked}
-          onChange={(e) => onCheck(leadId, e.target.checked)}
-          aria-label={`Select lead ${leadId}`}
-          className="h-3.5 w-3.5 cursor-pointer rounded border-zinc-300 accent-blue-600"
-        />
-      </td>
-
       {/* Lead ID + Created */}
       <td className="min-w-[150px] px-3 py-3 align-top">
         <a
@@ -109,7 +104,7 @@ function LeadRow({ lead, checked, onCheck }) {
           <Avatar name={customer?.name ?? "?"} size={28} className="mt-0.5 shrink-0" />
           <div className="min-w-0">
             <p className="truncate text-[12px] font-semibold text-zinc-800 dark:text-zinc-100">
-              {customer?.name ?? "â€”"}
+              {customer?.name ?? "—"}
             </p>
             {customer?.mobile && (
               <p className="mt-0.5 flex items-center gap-0.5 text-[11px] text-zinc-400 dark:text-zinc-500">
@@ -126,22 +121,8 @@ function LeadRow({ lead, checked, onCheck }) {
         </div>
       </td>
 
-      {/* Source */}
-      <td className="min-w-[100px] px-3 py-3 align-top">
-        <p className="text-[12px] text-zinc-700 dark:text-zinc-300">
-          {source?.name?.toLowerCase() ?? "â€”"}
-        </p>
-        {source?.medium && (
-          <p className="mt-0.5 text-[11px] text-zinc-400 dark:text-zinc-500">
-            {source.medium}
-          </p>
-        )}
-        {source?.campaign && (
-          <p className="text-[10px] text-zinc-300 dark:text-zinc-600">
-            Source status: {source.campaign.toLowerCase()}
-          </p>
-        )}
-      </td>
+
+
 
       {/* Loan */}
       <td className="min-w-[120px] px-3 py-3 align-top">
@@ -157,7 +138,7 @@ function LeadRow({ lead, checked, onCheck }) {
       {/* Next Action */}
       <td className="min-w-[180px] px-3 py-3 align-top">
         <p className="text-[12px] font-semibold text-zinc-800 dark:text-zinc-100">
-          {nextAction?.title ?? "â€”"}
+          {nextAction?.title ?? "—"}
         </p>
         {nextAction?.description && (
           <p className="mt-0.5 text-[11px] text-zinc-400 dark:text-zinc-500">
@@ -166,9 +147,8 @@ function LeadRow({ lead, checked, onCheck }) {
         )}
         {dueDate && (
           <p
-            className={`mt-0.5 text-[11px] font-medium ${
-              isSlaBreached ? "text-red-500 dark:text-red-400" : "text-zinc-500 dark:text-zinc-400"
-            }`}
+            className={`mt-0.5 text-[11px] font-medium ${isSlaBreached ? "text-red-500 dark:text-red-400" : "text-zinc-500 dark:text-zinc-400"
+              }`}
           >
             Due: {formatDateTime(dueDate)}
           </p>
@@ -194,15 +174,42 @@ function LeadRow({ lead, checked, onCheck }) {
         <p className="mt-0.5 text-[11px] text-zinc-400 dark:text-zinc-500">Not started</p>
       </td>
 
-      {/* Owner */}
-      <td className="min-w-[130px] px-3 py-3 align-top">
-        <p className="text-[12px] font-medium text-zinc-700 dark:text-zinc-300">
-          {owner?.assignedTo ?? "â€”"}
-        </p>
-        {owner?.queue && (
-          <p className="mt-0.5 text-[11px] text-zinc-400 dark:text-zinc-500">{owner.queue}</p>
-        )}
-        <div className="mt-1">{ownerBadge(owner?.assignedTo)}</div>
+      {/* Status */}
+      <td className="min-w-[80px] px-3 py-3 align-top">
+        <select
+          value={lead.status}
+          onChange={(e) => updateLeadStatus(lead.id, e.target.value)}
+          className={` cursor-pointer rounded-full border px-1 py-1.5 text-xs font-semibold outline-none transition-all
+      ${lead.status === "new"
+              ? "border-sky-200 bg-sky-50 text-sky-700"
+              : lead.status === "contacted"
+                ? "border-blue-200 bg-blue-50 text-blue-700"
+                : lead.status === "follow_up"
+                  ? "border-yellow-200 bg-yellow-50 text-yellow-700"
+                  : lead.status === "documents_pending"
+                    ? "border-orange-200 bg-orange-50 text-orange-700"
+                    : lead.status === "under_review"
+                      ? "border-purple-200 bg-purple-50 text-purple-700"
+                      : lead.status === "approved"
+                        ? "border-green-200 bg-green-50 text-green-700"
+                        : lead.status === "rejected"
+                          ? "border-red-200 bg-red-50 text-red-700"
+                          : lead.status === "disbursed"
+                            ? "border-emerald-200 bg-emerald-50 text-emerald-700"
+                            : "border-zinc-200 bg-zinc-50 text-zinc-600"
+            }
+      dark:border-zinc-700 dark:bg-zinc-800 dark:text-zinc-200`}
+        >
+          <option value="new">🟢 New Lead</option>
+          <option value="contacted">📞 Contacted</option>
+          <option value="follow_up">🔄 Follow Up</option>
+          <option value="documents_pending">📄 Docs Pending</option>
+          <option value="under_review">🔍 Under Review</option>
+          <option value="approved">✅ Approved</option>
+          <option value="rejected">❌ Rejected</option>
+          <option value="disbursed">💰 Disbursed</option>
+          <option value="closed">✔ Closed</option>
+        </select>
       </td>
 
       {/* Actions */}
@@ -212,32 +219,17 @@ function LeadRow({ lead, checked, onCheck }) {
             <IconButton
               ariaLabel={`View lead ${leadId}`}
               variant="default"
+              onClick={() => navigate(`/leads/${leadId}`)}
             >
               <Eye size={14} />
             </IconButton>
           )}
-          {rowActions.call !== false && (
-            <IconButton
-              ariaLabel={`Call customer for lead ${leadId}`}
-              variant="default"
-            >
-              <Phone size={14} />
-            </IconButton>
-          )}
           {rowActions.uploadDocument !== false && (
             <IconButton
-              ariaLabel={`Upload document for lead ${leadId}`}
+              ariaLabel={`View document of lead ${leadId}`}
               variant="default"
             >
               <FileUp size={14} />
-            </IconButton>
-          )}
-          {rowActions.delete !== false && (
-            <IconButton
-              ariaLabel={`Delete lead ${leadId}`}
-              variant="danger"
-            >
-              <Trash2 size={14} />
             </IconButton>
           )}
         </div>
@@ -251,7 +243,6 @@ LeadRow.propTypes = {
     leadId: PropTypes.string.isRequired,
     createdAt: PropTypes.string,
     customer: PropTypes.object,
-    source: PropTypes.object,
     loan: PropTypes.object,
     nextAction: PropTypes.object,
     sla: PropTypes.object,
@@ -259,8 +250,6 @@ LeadRow.propTypes = {
     owner: PropTypes.object,
     actions: PropTypes.object,
   }).isRequired,
-  checked: PropTypes.bool.isRequired,
-  onCheck: PropTypes.func.isRequired,
 };
 
 export default memo(LeadRow);

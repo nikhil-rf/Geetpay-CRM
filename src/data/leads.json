@@ -3,6 +3,43 @@
     "generatedAt": "2026-07-06T12:25:00Z",
     "organization": "GeetPay",
     "users": [
+      
+  {
+    "id": 1,
+    "name": "Mantu Kumar",
+    "initials": "MK",
+    "avatarColor": "bg-orange-500",
+    "payday": "₹80,000",
+    "status": "Breached",
+    "statusText": "Breached 5hrs ago"
+  },
+  {
+    "id": 2,
+    "name": "Ritik",
+    "initials": "R",
+    "avatarColor": "bg-blue-500",
+    "payday": "₹5,000",
+    "status": "Breached",
+    "statusText": "Breached 12hrs ago"
+  },
+  {
+    "id": 3,
+    "name": "MD Kalam",
+    "initials": "MK",
+    "avatarColor": "bg-green-600",
+    "payday": "₹11,000",
+    "status": "Due soon",
+    "statusText": "Follow-up due 6:30 pm"
+  },
+  {
+    "id": 4,
+    "name": "JyotT",
+    "initials": "J",
+    "avatarColor": "bg-gray-500",
+    "payday": "₹20,000",
+    "status": "Due soon",
+    "statusText": "Docs submitted, verify"
+  },
       {
         "email": "atelecaller@geetpay.com",
         "name": "A Telecaller",
@@ -20,14 +57,12 @@
           "conversions": 3,
           "conversionPercentage": 71
         },
-
         "requiresImmediateAttention": {
           "slaBreached": 8,
           "missingDocuments": 8,
           "followUpsDue": 3,
           "assignedToday": 2
         },
-
         "productivityToday": {
           "callsMade": 15,
           "connected": 10,

@@ -2,7 +2,7 @@
 import PropTypes from "prop-types";
 
 /**
- * StatusChip â€” slightly larger than Badge, used for SLA and loan priority labels
+ * StatusChip  slightly larger than Badge, used for SLA and loan priority labels
  * displayed inside table cells.
  *
  * Variants match Badge for consistency.

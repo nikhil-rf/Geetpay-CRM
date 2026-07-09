@@ -35,7 +35,7 @@ ProdRow.propTypes = {
 };
 
 /**
- * ProductivityToday â€” "YOUR PRODUCTIVITY TODAY" right card.
+ * ProductivityToday  "YOUR PRODUCTIVITY TODAY" right card.
  *
  * @param {Object} today - result of getProductivityToday()
  */

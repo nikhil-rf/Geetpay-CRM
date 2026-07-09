@@ -68,7 +68,7 @@ export default function TopBar() {
                 : "border-zinc-200 bg-white text-zinc-500 hover:bg-zinc-50",
             ].join(" ")}
           >
-            {/* Sun icon â€” visible in light mode, slides out in dark */}
+            {/* Sun icon  visible in light mode, slides out in dark */}
             <Sun
               className={[
                 "absolute h-4 w-4 transition-all duration-300",
@@ -79,7 +79,7 @@ export default function TopBar() {
               strokeWidth={2}
             />
 
-            {/* Moon icon â€” visible in dark mode, slides in from above */}
+            {/* Moon icon  visible in dark mode, slides in from above */}
             <Moon
               className={[
                 "absolute h-4 w-4 transition-all duration-300",
@@ -93,7 +93,7 @@ export default function TopBar() {
 
           <div className="hidden h-6 w-px bg-zinc-200 dark:bg-zinc-700 md:block" />
 
-          {/* User menu â€” desktop */}
+          {/* User menu  desktop */}
           <button className="hidden items-center gap-1.5 rounded-lg py-1 pl-1 pr-1 hover:bg-zinc-50 dark:hover:bg-zinc-700 md:flex">
             <UserCircle2 className="h-6 w-6 text-zinc-300 dark:text-zinc-500" strokeWidth={1.5} />
             <span className="text-[13px] font-medium text-zinc-600 dark:text-zinc-300">

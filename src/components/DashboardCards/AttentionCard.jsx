@@ -39,7 +39,7 @@ const ITEM_CONFIG = [
 ];
 
 /**
- * AttentionCard â€” "REQUIRES IMMEDIATE ATTENTION" centre card.
+ * AttentionCard  "REQUIRES IMMEDIATE ATTENTION" centre card.
  *
  * @param {Object} attention - result of getRequiresAttention()
  */

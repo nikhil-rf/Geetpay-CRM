@@ -3,7 +3,7 @@ import PropTypes from "prop-types";
 import { Search, X } from "lucide-react";
 
 /**
- * SearchBar â€” controlled search input with a clear button.
+ * SearchBar  controlled search input with a clear button.
  *
  * @param {string}   value    - controlled value
  * @param {Function} onChange - called with new string value

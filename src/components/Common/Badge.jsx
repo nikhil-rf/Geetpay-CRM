@@ -2,7 +2,7 @@
 import PropTypes from "prop-types";
 
 /**
- * Badge â€” a small colored pill.
+ * Badge a small colored pill.
  *
  * Variants:
  *  red    â†’ SLA Breached, urgent

@@ -1,0 +1,3446 @@
+{
+  "110000": {
+    "id": "110000",
+    "name": "Aarav Sharma",
+    "loanType": "GeoPay Personal Loan",
+    "status": "NEW",
+    "requestedAmount": 217027,
+    "phone": "+91 9812261093",
+    "email": "aarav.sharma@example.com",
+    "missingDocuments": {
+      "title": "Request Missing Documents",
+      "description": "Upload PAN, Aadhaar and latest Salary Slips."
+    },
+    "progressSteps": [
+      {
+        "label": "Lead Created",
+        "status": "completed"
+      },
+      {
+        "label": "First Contact",
+        "status": "pending"
+      },
+      {
+        "label": "Docs Requested",
+        "status": "pending"
+      },
+      {
+        "label": "Docs Verified",
+        "status": "pending"
+      },
+      {
+        "label": "Credit Review",
+        "status": "pending"
+      },
+      {
+        "label": "Approved",
+        "status": "pending"
+      }
+    ],
+    "stats": {
+      "monthlyIncome": 29412,
+      "monthlyIncomeValidated": false,
+      "docsUploaded": 6,
+      "docsTotal": 8,
+      "creditScore": 638,
+      "creditScoreRating": "Fair",
+      "leadSource": "Direct Web",
+      "leadCreatedDate": "Oct 24, 2025 10:16 AM"
+    },
+    "customerDetails": {
+      "dob": "12 Aug 1993 (32 yrs)",
+      "employmentType": "Salaried - Private Sector",
+      "employerName": "HCL",
+      "currentAddress": "Pune, India",
+      "panNumber": "ABCDE****F",
+      "bankName": "HDFC Bank"
+    },
+    "leadStatusInfo": {
+      "dueIn": "7h 48m",
+      "queuePosition": "#34 in Telecalling",
+      "riskLevel": "High Risk",
+      "status": "Follow Up",
+      "priority": "Low",
+      "assignedTo": "Rahul"
+    },
+    "documents": [
+      {
+        "id": "doc-1",
+        "name": "Selfie image verified",
+        "status": "complete",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-2",
+        "name": "PAN captured and name matched",
+        "status": "pending",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-3",
+        "name": "Aadhaar / KYC verified",
+        "status": "complete",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-4",
+        "name": "Current salary slip verified",
+        "status": "complete",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-5",
+        "name": "Company ID card verified",
+        "status": "complete",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-6",
+        "name": "Previous salary slips reviewed",
+        "status": "pending",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-7",
+        "name": "Bank account and IFSC verified",
+        "status": "pending",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-8",
+        "name": "CIBIL report available",
+        "status": "pending",
+        "actionRequired": true
+      }
+    ],
+    "callWorkspace": {
+      "dispositionOptions": [
+        "Connected - Interested",
+        "Connected - Not Interested",
+        "Not Reachable",
+        "Call Back Later"
+      ],
+      "disposition": "Connected - Interested",
+      "subDispositionOptions": [
+        "Will upload documents today",
+        "Requested callback",
+        "Needs more info"
+      ],
+      "subDisposition": "Will upload documents today",
+      "nextFollowUp": "2025-10-25T14:00",
+      "notes": ""
+    },
+    "applicationReadiness": {
+      "items": [
+        {
+          "label": "PAN captured",
+          "status": "complete"
+        },
+        {
+          "label": "Aadhaar / KYC verified",
+          "status": "complete"
+        },
+        {
+          "label": "Bank details captured",
+          "status": "complete"
+        },
+        {
+          "label": "Income proof available",
+          "status": "complete"
+        },
+        {
+          "label": "CIBIL ready",
+          "status": "pending"
+        },
+        {
+          "label": "Document checklist optional",
+          "status": "complete"
+        }
+      ]
+    },
+    "readyForCredit": {
+      "message": "Ensure all mandatory data are verified before handoff",
+      "enabled": false
+    }
+  },
+  "110001": {
+    "id": "110001",
+    "name": "Priya Singh",
+    "loanType": "GeoPay Personal Loan",
+    "status": "APPROVED",
+    "requestedAmount": 461390,
+    "phone": "+91 9894034835",
+    "email": "priya.singh@example.com",
+    "missingDocuments": {
+      "title": "Request Missing Documents",
+      "description": "Upload PAN, Aadhaar and latest Salary Slips."
+    },
+    "progressSteps": [
+      {
+        "label": "Lead Created",
+        "status": "completed"
+      },
+      {
+        "label": "First Contact",
+        "status": "completed"
+      },
+      {
+        "label": "Docs Requested",
+        "status": "pending"
+      },
+      {
+        "label": "Docs Verified",
+        "status": "completed"
+      },
+      {
+        "label": "Credit Review",
+        "status": "pending"
+      },
+      {
+        "label": "Approved",
+        "status": "completed"
+      }
+    ],
+    "stats": {
+      "monthlyIncome": 102183,
+      "monthlyIncomeValidated": false,
+      "docsUploaded": 2,
+      "docsTotal": 8,
+      "creditScore": 649,
+      "creditScoreRating": "Fair",
+      "leadSource": "Google Ads",
+      "leadCreatedDate": "Oct 24, 2025 10:16 AM"
+    },
+    "customerDetails": {
+      "dob": "12 Aug 1993 (32 yrs)",
+      "employmentType": "Salaried - Private Sector",
+      "employerName": "HCL",
+      "currentAddress": "Hyderabad, India",
+      "panNumber": "ABCDE****F",
+      "bankName": "SBI"
+    },
+    "leadStatusInfo": {
+      "dueIn": "13h 7m",
+      "queuePosition": "#31 in Telecalling",
+      "riskLevel": "High Risk",
+      "status": "New",
+      "priority": "Medium",
+      "assignedTo": "Amit"
+    },
+    "documents": [
+      {
+        "id": "doc-1",
+        "name": "Selfie image verified",
+        "status": "pending",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-2",
+        "name": "PAN captured and name matched",
+        "status": "complete",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-3",
+        "name": "Aadhaar / KYC verified",
+        "status": "pending",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-4",
+        "name": "Current salary slip verified",
+        "status": "pending",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-5",
+        "name": "Company ID card verified",
+        "status": "pending",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-6",
+        "name": "Previous salary slips reviewed",
+        "status": "complete",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-7",
+        "name": "Bank account and IFSC verified",
+        "status": "pending",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-8",
+        "name": "CIBIL report available",
+        "status": "pending",
+        "actionRequired": true
+      }
+    ],
+    "callWorkspace": {
+      "dispositionOptions": [
+        "Connected - Interested",
+        "Connected - Not Interested",
+        "Not Reachable",
+        "Call Back Later"
+      ],
+      "disposition": "Connected - Interested",
+      "subDispositionOptions": [
+        "Will upload documents today",
+        "Requested callback",
+        "Needs more info"
+      ],
+      "subDisposition": "Will upload documents today",
+      "nextFollowUp": "2025-10-25T14:00",
+      "notes": ""
+    },
+    "applicationReadiness": {
+      "items": [
+        {
+          "label": "PAN captured",
+          "status": "complete"
+        },
+        {
+          "label": "Aadhaar / KYC verified",
+          "status": "pending"
+        },
+        {
+          "label": "Bank details captured",
+          "status": "complete"
+        },
+        {
+          "label": "Income proof available",
+          "status": "pending"
+        },
+        {
+          "label": "CIBIL ready",
+          "status": "pending"
+        },
+        {
+          "label": "Document checklist optional",
+          "status": "complete"
+        }
+      ]
+    },
+    "readyForCredit": {
+      "message": "Ensure all mandatory data are verified before handoff",
+      "enabled": true
+    }
+  },
+  "110002": {
+    "id": "110002",
+    "name": "Rahul Verma",
+    "loanType": "GeoPay Personal Loan",
+    "status": "IN_PROGRESS",
+    "requestedAmount": 295124,
+    "phone": "+91 9844727293",
+    "email": "rahul.verma@example.com",
+    "missingDocuments": {
+      "title": "Request Missing Documents",
+      "description": "Upload PAN, Aadhaar and latest Salary Slips."
+    },
+    "progressSteps": [
+      {
+        "label": "Lead Created",
+        "status": "completed"
+      },
+      {
+        "label": "First Contact",
+        "status": "completed"
+      },
+      {
+        "label": "Docs Requested",
+        "status": "active"
+      },
+      {
+        "label": "Docs Verified",
+        "status": "pending"
+      },
+      {
+        "label": "Credit Review",
+        "status": "pending"
+      },
+      {
+        "label": "Approved",
+        "status": "pending"
+      }
+    ],
+    "stats": {
+      "monthlyIncome": 95868,
+      "monthlyIncomeValidated": true,
+      "docsUploaded": 4,
+      "docsTotal": 8,
+      "creditScore": 767,
+      "creditScoreRating": "Good",
+      "leadSource": "Facebook",
+      "leadCreatedDate": "Oct 24, 2025 10:16 AM"
+    },
+    "customerDetails": {
+      "dob": "12 Aug 1993 (32 yrs)",
+      "employmentType": "Salaried - Private Sector",
+      "employerName": "HCL",
+      "currentAddress": "Bangalore, India",
+      "panNumber": "ABCDE****F",
+      "bankName": "HDFC Bank"
+    },
+    "leadStatusInfo": {
+      "dueIn": "23h 50m",
+      "queuePosition": "#21 in Telecalling",
+      "riskLevel": "Medium Risk",
+      "status": "Contacted",
+      "priority": "Medium",
+      "assignedTo": "Rahul"
+    },
+    "documents": [
+      {
+        "id": "doc-1",
+        "name": "Selfie image verified",
+        "status": "pending",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-2",
+        "name": "PAN captured and name matched",
+        "status": "complete",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-3",
+        "name": "Aadhaar / KYC verified",
+        "status": "complete",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-4",
+        "name": "Current salary slip verified",
+        "status": "pending",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-5",
+        "name": "Company ID card verified",
+        "status": "complete",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-6",
+        "name": "Previous salary slips reviewed",
+        "status": "pending",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-7",
+        "name": "Bank account and IFSC verified",
+        "status": "complete",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-8",
+        "name": "CIBIL report available",
+        "status": "pending",
+        "actionRequired": true
+      }
+    ],
+    "callWorkspace": {
+      "dispositionOptions": [
+        "Connected - Interested",
+        "Connected - Not Interested",
+        "Not Reachable",
+        "Call Back Later"
+      ],
+      "disposition": "Connected - Interested",
+      "subDispositionOptions": [
+        "Will upload documents today",
+        "Requested callback",
+        "Needs more info"
+      ],
+      "subDisposition": "Will upload documents today",
+      "nextFollowUp": "2025-10-25T14:00",
+      "notes": ""
+    },
+    "applicationReadiness": {
+      "items": [
+        {
+          "label": "PAN captured",
+          "status": "pending"
+        },
+        {
+          "label": "Aadhaar / KYC verified",
+          "status": "pending"
+        },
+        {
+          "label": "Bank details captured",
+          "status": "complete"
+        },
+        {
+          "label": "Income proof available",
+          "status": "pending"
+        },
+        {
+          "label": "CIBIL ready",
+          "status": "pending"
+        },
+        {
+          "label": "Document checklist optional",
+          "status": "complete"
+        }
+      ]
+    },
+    "readyForCredit": {
+      "message": "Ensure all mandatory data are verified before handoff",
+      "enabled": true
+    }
+  },
+  "110003": {
+    "id": "110003",
+    "name": "Neha Gupta",
+    "loanType": "GeoPay Personal Loan",
+    "status": "UNDER_REVIEW",
+    "requestedAmount": 484263,
+    "phone": "+91 9899754695",
+    "email": "neha.gupta@example.com",
+    "missingDocuments": {
+      "title": "Request Missing Documents",
+      "description": "Upload PAN, Aadhaar and latest Salary Slips."
+    },
+    "progressSteps": [
+      {
+        "label": "Lead Created",
+        "status": "completed"
+      },
+      {
+        "label": "First Contact",
+        "status": "completed"
+      },
+      {
+        "label": "Docs Requested",
+        "status": "active"
+      },
+      {
+        "label": "Docs Verified",
+        "status": "pending"
+      },
+      {
+        "label": "Credit Review",
+        "status": "active"
+      },
+      {
+        "label": "Approved",
+        "status": "pending"
+      }
+    ],
+    "stats": {
+      "monthlyIncome": 106535,
+      "monthlyIncomeValidated": true,
+      "docsUploaded": 1,
+      "docsTotal": 8,
+      "creditScore": 673,
+      "creditScoreRating": "Fair",
+      "leadSource": "Direct Web",
+      "leadCreatedDate": "Oct 24, 2025 10:16 AM"
+    },
+    "customerDetails": {
+      "dob": "12 Aug 1993 (32 yrs)",
+      "employmentType": "Salaried - Private Sector",
+      "employerName": "TCS",
+      "currentAddress": "Hyderabad, India",
+      "panNumber": "ABCDE****F",
+      "bankName": "ICICI Bank"
+    },
+    "leadStatusInfo": {
+      "dueIn": "6h 59m",
+      "queuePosition": "#6 in Telecalling",
+      "riskLevel": "Low Risk",
+      "status": "Follow Up",
+      "priority": "Low",
+      "assignedTo": "Amit"
+    },
+    "documents": [
+      {
+        "id": "doc-1",
+        "name": "Selfie image verified",
+        "status": "pending",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-2",
+        "name": "PAN captured and name matched",
+        "status": "pending",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-3",
+        "name": "Aadhaar / KYC verified",
+        "status": "complete",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-4",
+        "name": "Current salary slip verified",
+        "status": "pending",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-5",
+        "name": "Company ID card verified",
+        "status": "complete",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-6",
+        "name": "Previous salary slips reviewed",
+        "status": "complete",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-7",
+        "name": "Bank account and IFSC verified",
+        "status": "complete",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-8",
+        "name": "CIBIL report available",
+        "status": "pending",
+        "actionRequired": false
+      }
+    ],
+    "callWorkspace": {
+      "dispositionOptions": [
+        "Connected - Interested",
+        "Connected - Not Interested",
+        "Not Reachable",
+        "Call Back Later"
+      ],
+      "disposition": "Connected - Interested",
+      "subDispositionOptions": [
+        "Will upload documents today",
+        "Requested callback",
+        "Needs more info"
+      ],
+      "subDisposition": "Will upload documents today",
+      "nextFollowUp": "2025-10-25T14:00",
+      "notes": ""
+    },
+    "applicationReadiness": {
+      "items": [
+        {
+          "label": "PAN captured",
+          "status": "pending"
+        },
+        {
+          "label": "Aadhaar / KYC verified",
+          "status": "pending"
+        },
+        {
+          "label": "Bank details captured",
+          "status": "complete"
+        },
+        {
+          "label": "Income proof available",
+          "status": "pending"
+        },
+        {
+          "label": "CIBIL ready",
+          "status": "complete"
+        },
+        {
+          "label": "Document checklist optional",
+          "status": "complete"
+        }
+      ]
+    },
+    "readyForCredit": {
+      "message": "Ensure all mandatory data are verified before handoff",
+      "enabled": true
+    }
+  },
+  "110004": {
+    "id": "110004",
+    "name": "Vikram Patel",
+    "loanType": "GeoPay Personal Loan",
+    "status": "IN_PROGRESS",
+    "requestedAmount": 350364,
+    "phone": "+91 9883414687",
+    "email": "vikram.patel@example.com",
+    "missingDocuments": {
+      "title": "Request Missing Documents",
+      "description": "Upload PAN, Aadhaar and latest Salary Slips."
+    },
+    "progressSteps": [
+      {
+        "label": "Lead Created",
+        "status": "completed"
+      },
+      {
+        "label": "First Contact",
+        "status": "completed"
+      },
+      {
+        "label": "Docs Requested",
+        "status": "active"
+      },
+      {
+        "label": "Docs Verified",
+        "status": "pending"
+      },
+      {
+        "label": "Credit Review",
+        "status": "pending"
+      },
+      {
+        "label": "Approved",
+        "status": "pending"
+      }
+    ],
+    "stats": {
+      "monthlyIncome": 109048,
+      "monthlyIncomeValidated": false,
+      "docsUploaded": 5,
+      "docsTotal": 8,
+      "creditScore": 820,
+      "creditScoreRating": "Excellent",
+      "leadSource": "Referral",
+      "leadCreatedDate": "Oct 24, 2025 10:16 AM"
+    },
+    "customerDetails": {
+      "dob": "12 Aug 1993 (32 yrs)",
+      "employmentType": "Salaried - Private Sector",
+      "employerName": "Infosys",
+      "currentAddress": "Jaipur, India",
+      "panNumber": "ABCDE****F",
+      "bankName": "HDFC Bank"
+    },
+    "leadStatusInfo": {
+      "dueIn": "3h 21m",
+      "queuePosition": "#6 in Telecalling",
+      "riskLevel": "High Risk",
+      "status": "Follow Up",
+      "priority": "High",
+      "assignedTo": "Priya"
+    },
+    "documents": [
+      {
+        "id": "doc-1",
+        "name": "Selfie image verified",
+        "status": "pending",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-2",
+        "name": "PAN captured and name matched",
+        "status": "complete",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-3",
+        "name": "Aadhaar / KYC verified",
+        "status": "complete",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-4",
+        "name": "Current salary slip verified",
+        "status": "complete",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-5",
+        "name": "Company ID card verified",
+        "status": "pending",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-6",
+        "name": "Previous salary slips reviewed",
+        "status": "pending",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-7",
+        "name": "Bank account and IFSC verified",
+        "status": "pending",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-8",
+        "name": "CIBIL report available",
+        "status": "pending",
+        "actionRequired": true
+      }
+    ],
+    "callWorkspace": {
+      "dispositionOptions": [
+        "Connected - Interested",
+        "Connected - Not Interested",
+        "Not Reachable",
+        "Call Back Later"
+      ],
+      "disposition": "Connected - Interested",
+      "subDispositionOptions": [
+        "Will upload documents today",
+        "Requested callback",
+        "Needs more info"
+      ],
+      "subDisposition": "Will upload documents today",
+      "nextFollowUp": "2025-10-25T14:00",
+      "notes": ""
+    },
+    "applicationReadiness": {
+      "items": [
+        {
+          "label": "PAN captured",
+          "status": "complete"
+        },
+        {
+          "label": "Aadhaar / KYC verified",
+          "status": "pending"
+        },
+        {
+          "label": "Bank details captured",
+          "status": "complete"
+        },
+        {
+          "label": "Income proof available",
+          "status": "complete"
+        },
+        {
+          "label": "CIBIL ready",
+          "status": "pending"
+        },
+        {
+          "label": "Document checklist optional",
+          "status": "complete"
+        }
+      ]
+    },
+    "readyForCredit": {
+      "message": "Ensure all mandatory data are verified before handoff",
+      "enabled": true
+    }
+  },
+  "110005": {
+    "id": "110005",
+    "name": "Anjali Mehta",
+    "loanType": "GeoPay Personal Loan",
+    "status": "REJECTED",
+    "requestedAmount": 432538,
+    "phone": "+91 9850376464",
+    "email": "anjali.mehta@example.com",
+    "missingDocuments": {
+      "title": "Request Missing Documents",
+      "description": "Upload PAN, Aadhaar and latest Salary Slips."
+    },
+    "progressSteps": [
+      {
+        "label": "Lead Created",
+        "status": "completed"
+      },
+      {
+        "label": "First Contact",
+        "status": "completed"
+      },
+      {
+        "label": "Docs Requested",
+        "status": "pending"
+      },
+      {
+        "label": "Docs Verified",
+        "status": "pending"
+      },
+      {
+        "label": "Credit Review",
+        "status": "pending"
+      },
+      {
+        "label": "Approved",
+        "status": "pending"
+      }
+    ],
+    "stats": {
+      "monthlyIncome": 44716,
+      "monthlyIncomeValidated": false,
+      "docsUploaded": 5,
+      "docsTotal": 8,
+      "creditScore": 781,
+      "creditScoreRating": "Excellent",
+      "leadSource": "Referral",
+      "leadCreatedDate": "Oct 24, 2025 10:16 AM"
+    },
+    "customerDetails": {
+      "dob": "12 Aug 1993 (32 yrs)",
+      "employmentType": "Salaried - Private Sector",
+      "employerName": "Infosys",
+      "currentAddress": "Mumbai, India",
+      "panNumber": "ABCDE****F",
+      "bankName": "ICICI Bank"
+    },
+    "leadStatusInfo": {
+      "dueIn": "15h 37m",
+      "queuePosition": "#17 in Telecalling",
+      "riskLevel": "Low Risk",
+      "status": "Contacted",
+      "priority": "High",
+      "assignedTo": "Sneha"
+    },
+    "documents": [
+      {
+        "id": "doc-1",
+        "name": "Selfie image verified",
+        "status": "pending",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-2",
+        "name": "PAN captured and name matched",
+        "status": "pending",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-3",
+        "name": "Aadhaar / KYC verified",
+        "status": "pending",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-4",
+        "name": "Current salary slip verified",
+        "status": "pending",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-5",
+        "name": "Company ID card verified",
+        "status": "pending",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-6",
+        "name": "Previous salary slips reviewed",
+        "status": "complete",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-7",
+        "name": "Bank account and IFSC verified",
+        "status": "complete",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-8",
+        "name": "CIBIL report available",
+        "status": "pending",
+        "actionRequired": false
+      }
+    ],
+    "callWorkspace": {
+      "dispositionOptions": [
+        "Connected - Interested",
+        "Connected - Not Interested",
+        "Not Reachable",
+        "Call Back Later"
+      ],
+      "disposition": "Connected - Interested",
+      "subDispositionOptions": [
+        "Will upload documents today",
+        "Requested callback",
+        "Needs more info"
+      ],
+      "subDisposition": "Will upload documents today",
+      "nextFollowUp": "2025-10-25T14:00",
+      "notes": ""
+    },
+    "applicationReadiness": {
+      "items": [
+        {
+          "label": "PAN captured",
+          "status": "pending"
+        },
+        {
+          "label": "Aadhaar / KYC verified",
+          "status": "pending"
+        },
+        {
+          "label": "Bank details captured",
+          "status": "complete"
+        },
+        {
+          "label": "Income proof available",
+          "status": "complete"
+        },
+        {
+          "label": "CIBIL ready",
+          "status": "complete"
+        },
+        {
+          "label": "Document checklist optional",
+          "status": "complete"
+        }
+      ]
+    },
+    "readyForCredit": {
+      "message": "Ensure all mandatory data are verified before handoff",
+      "enabled": true
+    }
+  },
+  "110006": {
+    "id": "110006",
+    "name": "Rohit Das",
+    "loanType": "GeoPay Personal Loan",
+    "status": "NEW",
+    "requestedAmount": 101494,
+    "phone": "+91 9836349137",
+    "email": "rohit.das@example.com",
+    "missingDocuments": {
+      "title": "Request Missing Documents",
+      "description": "Upload PAN, Aadhaar and latest Salary Slips."
+    },
+    "progressSteps": [
+      {
+        "label": "Lead Created",
+        "status": "completed"
+      },
+      {
+        "label": "First Contact",
+        "status": "pending"
+      },
+      {
+        "label": "Docs Requested",
+        "status": "pending"
+      },
+      {
+        "label": "Docs Verified",
+        "status": "pending"
+      },
+      {
+        "label": "Credit Review",
+        "status": "pending"
+      },
+      {
+        "label": "Approved",
+        "status": "pending"
+      }
+    ],
+    "stats": {
+      "monthlyIncome": 72202,
+      "monthlyIncomeValidated": true,
+      "docsUploaded": 2,
+      "docsTotal": 8,
+      "creditScore": 627,
+      "creditScoreRating": "Fair",
+      "leadSource": "Referral",
+      "leadCreatedDate": "Oct 24, 2025 10:16 AM"
+    },
+    "customerDetails": {
+      "dob": "12 Aug 1993 (32 yrs)",
+      "employmentType": "Salaried - Private Sector",
+      "employerName": "TechCorp India Pvt Ltd",
+      "currentAddress": "Chennai, India",
+      "panNumber": "ABCDE****F",
+      "bankName": "Axis Bank"
+    },
+    "leadStatusInfo": {
+      "dueIn": "10h 24m",
+      "queuePosition": "#17 in Telecalling",
+      "riskLevel": "Low Risk",
+      "status": "Follow Up",
+      "priority": "Medium",
+      "assignedTo": "Sneha"
+    },
+    "documents": [
+      {
+        "id": "doc-1",
+        "name": "Selfie image verified",
+        "status": "pending",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-2",
+        "name": "PAN captured and name matched",
+        "status": "pending",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-3",
+        "name": "Aadhaar / KYC verified",
+        "status": "pending",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-4",
+        "name": "Current salary slip verified",
+        "status": "pending",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-5",
+        "name": "Company ID card verified",
+        "status": "pending",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-6",
+        "name": "Previous salary slips reviewed",
+        "status": "complete",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-7",
+        "name": "Bank account and IFSC verified",
+        "status": "pending",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-8",
+        "name": "CIBIL report available",
+        "status": "pending",
+        "actionRequired": true
+      }
+    ],
+    "callWorkspace": {
+      "dispositionOptions": [
+        "Connected - Interested",
+        "Connected - Not Interested",
+        "Not Reachable",
+        "Call Back Later"
+      ],
+      "disposition": "Connected - Interested",
+      "subDispositionOptions": [
+        "Will upload documents today",
+        "Requested callback",
+        "Needs more info"
+      ],
+      "subDisposition": "Will upload documents today",
+      "nextFollowUp": "2025-10-25T14:00",
+      "notes": ""
+    },
+    "applicationReadiness": {
+      "items": [
+        {
+          "label": "PAN captured",
+          "status": "pending"
+        },
+        {
+          "label": "Aadhaar / KYC verified",
+          "status": "complete"
+        },
+        {
+          "label": "Bank details captured",
+          "status": "complete"
+        },
+        {
+          "label": "Income proof available",
+          "status": "pending"
+        },
+        {
+          "label": "CIBIL ready",
+          "status": "complete"
+        },
+        {
+          "label": "Document checklist optional",
+          "status": "complete"
+        }
+      ]
+    },
+    "readyForCredit": {
+      "message": "Ensure all mandatory data are verified before handoff",
+      "enabled": true
+    }
+  },
+  "110007": {
+    "id": "110007",
+    "name": "Sneha Iyer",
+    "loanType": "GeoPay Personal Loan",
+    "status": "REJECTED",
+    "requestedAmount": 496770,
+    "phone": "+91 9893007032",
+    "email": "sneha.iyer@example.com",
+    "missingDocuments": {
+      "title": "Request Missing Documents",
+      "description": "Upload PAN, Aadhaar and latest Salary Slips."
+    },
+    "progressSteps": [
+      {
+        "label": "Lead Created",
+        "status": "completed"
+      },
+      {
+        "label": "First Contact",
+        "status": "completed"
+      },
+      {
+        "label": "Docs Requested",
+        "status": "pending"
+      },
+      {
+        "label": "Docs Verified",
+        "status": "pending"
+      },
+      {
+        "label": "Credit Review",
+        "status": "pending"
+      },
+      {
+        "label": "Approved",
+        "status": "pending"
+      }
+    ],
+    "stats": {
+      "monthlyIncome": 85932,
+      "monthlyIncomeValidated": true,
+      "docsUploaded": 7,
+      "docsTotal": 8,
+      "creditScore": 643,
+      "creditScoreRating": "Fair",
+      "leadSource": "Google Ads",
+      "leadCreatedDate": "Oct 24, 2025 10:16 AM"
+    },
+    "customerDetails": {
+      "dob": "12 Aug 1993 (32 yrs)",
+      "employmentType": "Salaried - Private Sector",
+      "employerName": "HCL",
+      "currentAddress": "Jaipur, India",
+      "panNumber": "ABCDE****F",
+      "bankName": "ICICI Bank"
+    },
+    "leadStatusInfo": {
+      "dueIn": "2h 44m",
+      "queuePosition": "#30 in Telecalling",
+      "riskLevel": "High Risk",
+      "status": "New",
+      "priority": "Low",
+      "assignedTo": "Priya"
+    },
+    "documents": [
+      {
+        "id": "doc-1",
+        "name": "Selfie image verified",
+        "status": "complete",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-2",
+        "name": "PAN captured and name matched",
+        "status": "pending",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-3",
+        "name": "Aadhaar / KYC verified",
+        "status": "pending",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-4",
+        "name": "Current salary slip verified",
+        "status": "pending",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-5",
+        "name": "Company ID card verified",
+        "status": "complete",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-6",
+        "name": "Previous salary slips reviewed",
+        "status": "pending",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-7",
+        "name": "Bank account and IFSC verified",
+        "status": "complete",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-8",
+        "name": "CIBIL report available",
+        "status": "pending",
+        "actionRequired": false
+      }
+    ],
+    "callWorkspace": {
+      "dispositionOptions": [
+        "Connected - Interested",
+        "Connected - Not Interested",
+        "Not Reachable",
+        "Call Back Later"
+      ],
+      "disposition": "Connected - Interested",
+      "subDispositionOptions": [
+        "Will upload documents today",
+        "Requested callback",
+        "Needs more info"
+      ],
+      "subDisposition": "Will upload documents today",
+      "nextFollowUp": "2025-10-25T14:00",
+      "notes": ""
+    },
+    "applicationReadiness": {
+      "items": [
+        {
+          "label": "PAN captured",
+          "status": "pending"
+        },
+        {
+          "label": "Aadhaar / KYC verified",
+          "status": "pending"
+        },
+        {
+          "label": "Bank details captured",
+          "status": "complete"
+        },
+        {
+          "label": "Income proof available",
+          "status": "pending"
+        },
+        {
+          "label": "CIBIL ready",
+          "status": "pending"
+        },
+        {
+          "label": "Document checklist optional",
+          "status": "complete"
+        }
+      ]
+    },
+    "readyForCredit": {
+      "message": "Ensure all mandatory data are verified before handoff",
+      "enabled": false
+    }
+  },
+  "110008": {
+    "id": "110008",
+    "name": "Karan Malhotra",
+    "loanType": "GeoPay Personal Loan",
+    "status": "UNDER_REVIEW",
+    "requestedAmount": 169011,
+    "phone": "+91 9889082757",
+    "email": "karan.malhotra@example.com",
+    "missingDocuments": {
+      "title": "Request Missing Documents",
+      "description": "Upload PAN, Aadhaar and latest Salary Slips."
+    },
+    "progressSteps": [
+      {
+        "label": "Lead Created",
+        "status": "completed"
+      },
+      {
+        "label": "First Contact",
+        "status": "completed"
+      },
+      {
+        "label": "Docs Requested",
+        "status": "active"
+      },
+      {
+        "label": "Docs Verified",
+        "status": "pending"
+      },
+      {
+        "label": "Credit Review",
+        "status": "active"
+      },
+      {
+        "label": "Approved",
+        "status": "pending"
+      }
+    ],
+    "stats": {
+      "monthlyIncome": 76754,
+      "monthlyIncomeValidated": false,
+      "docsUploaded": 5,
+      "docsTotal": 8,
+      "creditScore": 799,
+      "creditScoreRating": "Excellent",
+      "leadSource": "Direct Web",
+      "leadCreatedDate": "Oct 24, 2025 10:16 AM"
+    },
+    "customerDetails": {
+      "dob": "12 Aug 1993 (32 yrs)",
+      "employmentType": "Salaried - Private Sector",
+      "employerName": "Cognizant",
+      "currentAddress": "Hyderabad, India",
+      "panNumber": "ABCDE****F",
+      "bankName": "HDFC Bank"
+    },
+    "leadStatusInfo": {
+      "dueIn": "6h 6m",
+      "queuePosition": "#26 in Telecalling",
+      "riskLevel": "High Risk",
+      "status": "New",
+      "priority": "Medium",
+      "assignedTo": "Amit"
+    },
+    "documents": [
+      {
+        "id": "doc-1",
+        "name": "Selfie image verified",
+        "status": "complete",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-2",
+        "name": "PAN captured and name matched",
+        "status": "complete",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-3",
+        "name": "Aadhaar / KYC verified",
+        "status": "pending",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-4",
+        "name": "Current salary slip verified",
+        "status": "complete",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-5",
+        "name": "Company ID card verified",
+        "status": "pending",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-6",
+        "name": "Previous salary slips reviewed",
+        "status": "pending",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-7",
+        "name": "Bank account and IFSC verified",
+        "status": "pending",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-8",
+        "name": "CIBIL report available",
+        "status": "pending",
+        "actionRequired": true
+      }
+    ],
+    "callWorkspace": {
+      "dispositionOptions": [
+        "Connected - Interested",
+        "Connected - Not Interested",
+        "Not Reachable",
+        "Call Back Later"
+      ],
+      "disposition": "Connected - Interested",
+      "subDispositionOptions": [
+        "Will upload documents today",
+        "Requested callback",
+        "Needs more info"
+      ],
+      "subDisposition": "Will upload documents today",
+      "nextFollowUp": "2025-10-25T14:00",
+      "notes": ""
+    },
+    "applicationReadiness": {
+      "items": [
+        {
+          "label": "PAN captured",
+          "status": "complete"
+        },
+        {
+          "label": "Aadhaar / KYC verified",
+          "status": "complete"
+        },
+        {
+          "label": "Bank details captured",
+          "status": "complete"
+        },
+        {
+          "label": "Income proof available",
+          "status": "complete"
+        },
+        {
+          "label": "CIBIL ready",
+          "status": "complete"
+        },
+        {
+          "label": "Document checklist optional",
+          "status": "complete"
+        }
+      ]
+    },
+    "readyForCredit": {
+      "message": "Ensure all mandatory data are verified before handoff",
+      "enabled": false
+    }
+  },
+  "110009": {
+    "id": "110009",
+    "name": "Pooja Nair",
+    "loanType": "GeoPay Personal Loan",
+    "status": "UNDER_REVIEW",
+    "requestedAmount": 345574,
+    "phone": "+91 9855070623",
+    "email": "pooja.nair@example.com",
+    "missingDocuments": {
+      "title": "Request Missing Documents",
+      "description": "Upload PAN, Aadhaar and latest Salary Slips."
+    },
+    "progressSteps": [
+      {
+        "label": "Lead Created",
+        "status": "completed"
+      },
+      {
+        "label": "First Contact",
+        "status": "completed"
+      },
+      {
+        "label": "Docs Requested",
+        "status": "active"
+      },
+      {
+        "label": "Docs Verified",
+        "status": "pending"
+      },
+      {
+        "label": "Credit Review",
+        "status": "active"
+      },
+      {
+        "label": "Approved",
+        "status": "pending"
+      }
+    ],
+    "stats": {
+      "monthlyIncome": 114366,
+      "monthlyIncomeValidated": false,
+      "docsUploaded": 5,
+      "docsTotal": 8,
+      "creditScore": 720,
+      "creditScoreRating": "Good",
+      "leadSource": "Facebook",
+      "leadCreatedDate": "Oct 24, 2025 10:16 AM"
+    },
+    "customerDetails": {
+      "dob": "12 Aug 1993 (32 yrs)",
+      "employmentType": "Salaried - Private Sector",
+      "employerName": "TechCorp India Pvt Ltd",
+      "currentAddress": "Jaipur, India",
+      "panNumber": "ABCDE****F",
+      "bankName": "ICICI Bank"
+    },
+    "leadStatusInfo": {
+      "dueIn": "8h 21m",
+      "queuePosition": "#3 in Telecalling",
+      "riskLevel": "Low Risk",
+      "status": "Follow Up",
+      "priority": "Medium",
+      "assignedTo": "Amit"
+    },
+    "documents": [
+      {
+        "id": "doc-1",
+        "name": "Selfie image verified",
+        "status": "complete",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-2",
+        "name": "PAN captured and name matched",
+        "status": "pending",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-3",
+        "name": "Aadhaar / KYC verified",
+        "status": "complete",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-4",
+        "name": "Current salary slip verified",
+        "status": "pending",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-5",
+        "name": "Company ID card verified",
+        "status": "pending",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-6",
+        "name": "Previous salary slips reviewed",
+        "status": "complete",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-7",
+        "name": "Bank account and IFSC verified",
+        "status": "pending",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-8",
+        "name": "CIBIL report available",
+        "status": "pending",
+        "actionRequired": true
+      }
+    ],
+    "callWorkspace": {
+      "dispositionOptions": [
+        "Connected - Interested",
+        "Connected - Not Interested",
+        "Not Reachable",
+        "Call Back Later"
+      ],
+      "disposition": "Connected - Interested",
+      "subDispositionOptions": [
+        "Will upload documents today",
+        "Requested callback",
+        "Needs more info"
+      ],
+      "subDisposition": "Will upload documents today",
+      "nextFollowUp": "2025-10-25T14:00",
+      "notes": ""
+    },
+    "applicationReadiness": {
+      "items": [
+        {
+          "label": "PAN captured",
+          "status": "pending"
+        },
+        {
+          "label": "Aadhaar / KYC verified",
+          "status": "complete"
+        },
+        {
+          "label": "Bank details captured",
+          "status": "complete"
+        },
+        {
+          "label": "Income proof available",
+          "status": "complete"
+        },
+        {
+          "label": "CIBIL ready",
+          "status": "complete"
+        },
+        {
+          "label": "Document checklist optional",
+          "status": "complete"
+        }
+      ]
+    },
+    "readyForCredit": {
+      "message": "Ensure all mandatory data are verified before handoff",
+      "enabled": true
+    }
+  },
+  "110010": {
+    "id": "110010",
+    "name": "Aditya Rao",
+    "loanType": "GeoPay Personal Loan",
+    "status": "UNDER_REVIEW",
+    "requestedAmount": 404526,
+    "phone": "+91 9835655407",
+    "email": "aditya.rao@example.com",
+    "missingDocuments": {
+      "title": "Request Missing Documents",
+      "description": "Upload PAN, Aadhaar and latest Salary Slips."
+    },
+    "progressSteps": [
+      {
+        "label": "Lead Created",
+        "status": "completed"
+      },
+      {
+        "label": "First Contact",
+        "status": "completed"
+      },
+      {
+        "label": "Docs Requested",
+        "status": "active"
+      },
+      {
+        "label": "Docs Verified",
+        "status": "pending"
+      },
+      {
+        "label": "Credit Review",
+        "status": "active"
+      },
+      {
+        "label": "Approved",
+        "status": "pending"
+      }
+    ],
+    "stats": {
+      "monthlyIncome": 82909,
+      "monthlyIncomeValidated": true,
+      "docsUploaded": 7,
+      "docsTotal": 8,
+      "creditScore": 763,
+      "creditScoreRating": "Good",
+      "leadSource": "Referral",
+      "leadCreatedDate": "Oct 24, 2025 10:16 AM"
+    },
+    "customerDetails": {
+      "dob": "12 Aug 1993 (32 yrs)",
+      "employmentType": "Salaried - Private Sector",
+      "employerName": "Cognizant",
+      "currentAddress": "Jaipur, India",
+      "panNumber": "ABCDE****F",
+      "bankName": "Axis Bank"
+    },
+    "leadStatusInfo": {
+      "dueIn": "12h 54m",
+      "queuePosition": "#34 in Telecalling",
+      "riskLevel": "High Risk",
+      "status": "Contacted",
+      "priority": "High",
+      "assignedTo": "Priya"
+    },
+    "documents": [
+      {
+        "id": "doc-1",
+        "name": "Selfie image verified",
+        "status": "complete",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-2",
+        "name": "PAN captured and name matched",
+        "status": "pending",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-3",
+        "name": "Aadhaar / KYC verified",
+        "status": "complete",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-4",
+        "name": "Current salary slip verified",
+        "status": "complete",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-5",
+        "name": "Company ID card verified",
+        "status": "complete",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-6",
+        "name": "Previous salary slips reviewed",
+        "status": "complete",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-7",
+        "name": "Bank account and IFSC verified",
+        "status": "complete",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-8",
+        "name": "CIBIL report available",
+        "status": "complete",
+        "actionRequired": true
+      }
+    ],
+    "callWorkspace": {
+      "dispositionOptions": [
+        "Connected - Interested",
+        "Connected - Not Interested",
+        "Not Reachable",
+        "Call Back Later"
+      ],
+      "disposition": "Connected - Interested",
+      "subDispositionOptions": [
+        "Will upload documents today",
+        "Requested callback",
+        "Needs more info"
+      ],
+      "subDisposition": "Will upload documents today",
+      "nextFollowUp": "2025-10-25T14:00",
+      "notes": ""
+    },
+    "applicationReadiness": {
+      "items": [
+        {
+          "label": "PAN captured",
+          "status": "pending"
+        },
+        {
+          "label": "Aadhaar / KYC verified",
+          "status": "pending"
+        },
+        {
+          "label": "Bank details captured",
+          "status": "complete"
+        },
+        {
+          "label": "Income proof available",
+          "status": "pending"
+        },
+        {
+          "label": "CIBIL ready",
+          "status": "pending"
+        },
+        {
+          "label": "Document checklist optional",
+          "status": "complete"
+        }
+      ]
+    },
+    "readyForCredit": {
+      "message": "Ensure all mandatory data are verified before handoff",
+      "enabled": false
+    }
+  },
+  "110011": {
+    "id": "110011",
+    "name": "Simran Kaur",
+    "loanType": "GeoPay Personal Loan",
+    "status": "APPROVED",
+    "requestedAmount": 294721,
+    "phone": "+91 9855628923",
+    "email": "simran.kaur@example.com",
+    "missingDocuments": {
+      "title": "Request Missing Documents",
+      "description": "Upload PAN, Aadhaar and latest Salary Slips."
+    },
+    "progressSteps": [
+      {
+        "label": "Lead Created",
+        "status": "completed"
+      },
+      {
+        "label": "First Contact",
+        "status": "completed"
+      },
+      {
+        "label": "Docs Requested",
+        "status": "pending"
+      },
+      {
+        "label": "Docs Verified",
+        "status": "completed"
+      },
+      {
+        "label": "Credit Review",
+        "status": "pending"
+      },
+      {
+        "label": "Approved",
+        "status": "completed"
+      }
+    ],
+    "stats": {
+      "monthlyIncome": 74009,
+      "monthlyIncomeValidated": true,
+      "docsUploaded": 1,
+      "docsTotal": 8,
+      "creditScore": 788,
+      "creditScoreRating": "Excellent",
+      "leadSource": "Google Ads",
+      "leadCreatedDate": "Oct 24, 2025 10:16 AM"
+    },
+    "customerDetails": {
+      "dob": "12 Aug 1993 (32 yrs)",
+      "employmentType": "Salaried - Private Sector",
+      "employerName": "Cognizant",
+      "currentAddress": "Hyderabad, India",
+      "panNumber": "ABCDE****F",
+      "bankName": "ICICI Bank"
+    },
+    "leadStatusInfo": {
+      "dueIn": "11h 26m",
+      "queuePosition": "#12 in Telecalling",
+      "riskLevel": "Low Risk",
+      "status": "Follow Up",
+      "priority": "Medium",
+      "assignedTo": "Sneha"
+    },
+    "documents": [
+      {
+        "id": "doc-1",
+        "name": "Selfie image verified",
+        "status": "complete",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-2",
+        "name": "PAN captured and name matched",
+        "status": "complete",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-3",
+        "name": "Aadhaar / KYC verified",
+        "status": "complete",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-4",
+        "name": "Current salary slip verified",
+        "status": "pending",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-5",
+        "name": "Company ID card verified",
+        "status": "complete",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-6",
+        "name": "Previous salary slips reviewed",
+        "status": "complete",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-7",
+        "name": "Bank account and IFSC verified",
+        "status": "complete",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-8",
+        "name": "CIBIL report available",
+        "status": "pending",
+        "actionRequired": true
+      }
+    ],
+    "callWorkspace": {
+      "dispositionOptions": [
+        "Connected - Interested",
+        "Connected - Not Interested",
+        "Not Reachable",
+        "Call Back Later"
+      ],
+      "disposition": "Connected - Interested",
+      "subDispositionOptions": [
+        "Will upload documents today",
+        "Requested callback",
+        "Needs more info"
+      ],
+      "subDisposition": "Will upload documents today",
+      "nextFollowUp": "2025-10-25T14:00",
+      "notes": ""
+    },
+    "applicationReadiness": {
+      "items": [
+        {
+          "label": "PAN captured",
+          "status": "pending"
+        },
+        {
+          "label": "Aadhaar / KYC verified",
+          "status": "complete"
+        },
+        {
+          "label": "Bank details captured",
+          "status": "complete"
+        },
+        {
+          "label": "Income proof available",
+          "status": "pending"
+        },
+        {
+          "label": "CIBIL ready",
+          "status": "pending"
+        },
+        {
+          "label": "Document checklist optional",
+          "status": "complete"
+        }
+      ]
+    },
+    "readyForCredit": {
+      "message": "Ensure all mandatory data are verified before handoff",
+      "enabled": false
+    }
+  },
+  "110012": {
+    "id": "110012",
+    "name": "Mohit Jain",
+    "loanType": "GeoPay Personal Loan",
+    "status": "IN_PROGRESS",
+    "requestedAmount": 225297,
+    "phone": "+91 9822495174",
+    "email": "mohit.jain@example.com",
+    "missingDocuments": {
+      "title": "Request Missing Documents",
+      "description": "Upload PAN, Aadhaar and latest Salary Slips."
+    },
+    "progressSteps": [
+      {
+        "label": "Lead Created",
+        "status": "completed"
+      },
+      {
+        "label": "First Contact",
+        "status": "completed"
+      },
+      {
+        "label": "Docs Requested",
+        "status": "active"
+      },
+      {
+        "label": "Docs Verified",
+        "status": "pending"
+      },
+      {
+        "label": "Credit Review",
+        "status": "pending"
+      },
+      {
+        "label": "Approved",
+        "status": "pending"
+      }
+    ],
+    "stats": {
+      "monthlyIncome": 69607,
+      "monthlyIncomeValidated": true,
+      "docsUploaded": 7,
+      "docsTotal": 8,
+      "creditScore": 711,
+      "creditScoreRating": "Good",
+      "leadSource": "Direct Web",
+      "leadCreatedDate": "Oct 24, 2025 10:16 AM"
+    },
+    "customerDetails": {
+      "dob": "12 Aug 1993 (32 yrs)",
+      "employmentType": "Salaried - Private Sector",
+      "employerName": "TCS",
+      "currentAddress": "Bangalore, India",
+      "panNumber": "ABCDE****F",
+      "bankName": "ICICI Bank"
+    },
+    "leadStatusInfo": {
+      "dueIn": "21h 11m",
+      "queuePosition": "#37 in Telecalling",
+      "riskLevel": "High Risk",
+      "status": "New",
+      "priority": "High",
+      "assignedTo": "Sneha"
+    },
+    "documents": [
+      {
+        "id": "doc-1",
+        "name": "Selfie image verified",
+        "status": "pending",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-2",
+        "name": "PAN captured and name matched",
+        "status": "pending",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-3",
+        "name": "Aadhaar / KYC verified",
+        "status": "pending",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-4",
+        "name": "Current salary slip verified",
+        "status": "complete",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-5",
+        "name": "Company ID card verified",
+        "status": "pending",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-6",
+        "name": "Previous salary slips reviewed",
+        "status": "pending",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-7",
+        "name": "Bank account and IFSC verified",
+        "status": "complete",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-8",
+        "name": "CIBIL report available",
+        "status": "complete",
+        "actionRequired": false
+      }
+    ],
+    "callWorkspace": {
+      "dispositionOptions": [
+        "Connected - Interested",
+        "Connected - Not Interested",
+        "Not Reachable",
+        "Call Back Later"
+      ],
+      "disposition": "Connected - Interested",
+      "subDispositionOptions": [
+        "Will upload documents today",
+        "Requested callback",
+        "Needs more info"
+      ],
+      "subDisposition": "Will upload documents today",
+      "nextFollowUp": "2025-10-25T14:00",
+      "notes": ""
+    },
+    "applicationReadiness": {
+      "items": [
+        {
+          "label": "PAN captured",
+          "status": "complete"
+        },
+        {
+          "label": "Aadhaar / KYC verified",
+          "status": "complete"
+        },
+        {
+          "label": "Bank details captured",
+          "status": "complete"
+        },
+        {
+          "label": "Income proof available",
+          "status": "complete"
+        },
+        {
+          "label": "CIBIL ready",
+          "status": "pending"
+        },
+        {
+          "label": "Document checklist optional",
+          "status": "complete"
+        }
+      ]
+    },
+    "readyForCredit": {
+      "message": "Ensure all mandatory data are verified before handoff",
+      "enabled": true
+    }
+  },
+  "110013": {
+    "id": "110013",
+    "name": "Nisha Yadav",
+    "loanType": "GeoPay Personal Loan",
+    "status": "REJECTED",
+    "requestedAmount": 329537,
+    "phone": "+91 9883964964",
+    "email": "nisha.yadav@example.com",
+    "missingDocuments": {
+      "title": "Request Missing Documents",
+      "description": "Upload PAN, Aadhaar and latest Salary Slips."
+    },
+    "progressSteps": [
+      {
+        "label": "Lead Created",
+        "status": "completed"
+      },
+      {
+        "label": "First Contact",
+        "status": "completed"
+      },
+      {
+        "label": "Docs Requested",
+        "status": "pending"
+      },
+      {
+        "label": "Docs Verified",
+        "status": "pending"
+      },
+      {
+        "label": "Credit Review",
+        "status": "pending"
+      },
+      {
+        "label": "Approved",
+        "status": "pending"
+      }
+    ],
+    "stats": {
+      "monthlyIncome": 30114,
+      "monthlyIncomeValidated": false,
+      "docsUploaded": 7,
+      "docsTotal": 8,
+      "creditScore": 744,
+      "creditScoreRating": "Good",
+      "leadSource": "Google Ads",
+      "leadCreatedDate": "Oct 24, 2025 10:16 AM"
+    },
+    "customerDetails": {
+      "dob": "12 Aug 1993 (32 yrs)",
+      "employmentType": "Salaried - Private Sector",
+      "employerName": "Infosys",
+      "currentAddress": "Bangalore, India",
+      "panNumber": "ABCDE****F",
+      "bankName": "ICICI Bank"
+    },
+    "leadStatusInfo": {
+      "dueIn": "7h 4m",
+      "queuePosition": "#2 in Telecalling",
+      "riskLevel": "Low Risk",
+      "status": "Contacted",
+      "priority": "Low",
+      "assignedTo": "Unassigned"
+    },
+    "documents": [
+      {
+        "id": "doc-1",
+        "name": "Selfie image verified",
+        "status": "pending",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-2",
+        "name": "PAN captured and name matched",
+        "status": "pending",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-3",
+        "name": "Aadhaar / KYC verified",
+        "status": "complete",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-4",
+        "name": "Current salary slip verified",
+        "status": "complete",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-5",
+        "name": "Company ID card verified",
+        "status": "pending",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-6",
+        "name": "Previous salary slips reviewed",
+        "status": "pending",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-7",
+        "name": "Bank account and IFSC verified",
+        "status": "complete",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-8",
+        "name": "CIBIL report available",
+        "status": "complete",
+        "actionRequired": true
+      }
+    ],
+    "callWorkspace": {
+      "dispositionOptions": [
+        "Connected - Interested",
+        "Connected - Not Interested",
+        "Not Reachable",
+        "Call Back Later"
+      ],
+      "disposition": "Connected - Interested",
+      "subDispositionOptions": [
+        "Will upload documents today",
+        "Requested callback",
+        "Needs more info"
+      ],
+      "subDisposition": "Will upload documents today",
+      "nextFollowUp": "2025-10-25T14:00",
+      "notes": ""
+    },
+    "applicationReadiness": {
+      "items": [
+        {
+          "label": "PAN captured",
+          "status": "pending"
+        },
+        {
+          "label": "Aadhaar / KYC verified",
+          "status": "complete"
+        },
+        {
+          "label": "Bank details captured",
+          "status": "complete"
+        },
+        {
+          "label": "Income proof available",
+          "status": "pending"
+        },
+        {
+          "label": "CIBIL ready",
+          "status": "pending"
+        },
+        {
+          "label": "Document checklist optional",
+          "status": "complete"
+        }
+      ]
+    },
+    "readyForCredit": {
+      "message": "Ensure all mandatory data are verified before handoff",
+      "enabled": true
+    }
+  },
+  "110014": {
+    "id": "110014",
+    "name": "Arjun Kapoor",
+    "loanType": "GeoPay Personal Loan",
+    "status": "IN_PROGRESS",
+    "requestedAmount": 310866,
+    "phone": "+91 9866850435",
+    "email": "arjun.kapoor@example.com",
+    "missingDocuments": {
+      "title": "Request Missing Documents",
+      "description": "Upload PAN, Aadhaar and latest Salary Slips."
+    },
+    "progressSteps": [
+      {
+        "label": "Lead Created",
+        "status": "completed"
+      },
+      {
+        "label": "First Contact",
+        "status": "completed"
+      },
+      {
+        "label": "Docs Requested",
+        "status": "active"
+      },
+      {
+        "label": "Docs Verified",
+        "status": "pending"
+      },
+      {
+        "label": "Credit Review",
+        "status": "pending"
+      },
+      {
+        "label": "Approved",
+        "status": "pending"
+      }
+    ],
+    "stats": {
+      "monthlyIncome": 89330,
+      "monthlyIncomeValidated": true,
+      "docsUploaded": 7,
+      "docsTotal": 8,
+      "creditScore": 655,
+      "creditScoreRating": "Fair",
+      "leadSource": "Facebook",
+      "leadCreatedDate": "Oct 24, 2025 10:16 AM"
+    },
+    "customerDetails": {
+      "dob": "12 Aug 1993 (32 yrs)",
+      "employmentType": "Salaried - Private Sector",
+      "employerName": "Wipro",
+      "currentAddress": "Delhi, India",
+      "panNumber": "ABCDE****F",
+      "bankName": "SBI"
+    },
+    "leadStatusInfo": {
+      "dueIn": "8h 39m",
+      "queuePosition": "#40 in Telecalling",
+      "riskLevel": "Medium Risk",
+      "status": "Contacted",
+      "priority": "High",
+      "assignedTo": "Amit"
+    },
+    "documents": [
+      {
+        "id": "doc-1",
+        "name": "Selfie image verified",
+        "status": "pending",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-2",
+        "name": "PAN captured and name matched",
+        "status": "pending",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-3",
+        "name": "Aadhaar / KYC verified",
+        "status": "complete",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-4",
+        "name": "Current salary slip verified",
+        "status": "complete",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-5",
+        "name": "Company ID card verified",
+        "status": "complete",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-6",
+        "name": "Previous salary slips reviewed",
+        "status": "complete",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-7",
+        "name": "Bank account and IFSC verified",
+        "status": "pending",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-8",
+        "name": "CIBIL report available",
+        "status": "complete",
+        "actionRequired": false
+      }
+    ],
+    "callWorkspace": {
+      "dispositionOptions": [
+        "Connected - Interested",
+        "Connected - Not Interested",
+        "Not Reachable",
+        "Call Back Later"
+      ],
+      "disposition": "Connected - Interested",
+      "subDispositionOptions": [
+        "Will upload documents today",
+        "Requested callback",
+        "Needs more info"
+      ],
+      "subDisposition": "Will upload documents today",
+      "nextFollowUp": "2025-10-25T14:00",
+      "notes": ""
+    },
+    "applicationReadiness": {
+      "items": [
+        {
+          "label": "PAN captured",
+          "status": "complete"
+        },
+        {
+          "label": "Aadhaar / KYC verified",
+          "status": "pending"
+        },
+        {
+          "label": "Bank details captured",
+          "status": "complete"
+        },
+        {
+          "label": "Income proof available",
+          "status": "complete"
+        },
+        {
+          "label": "CIBIL ready",
+          "status": "pending"
+        },
+        {
+          "label": "Document checklist optional",
+          "status": "complete"
+        }
+      ]
+    },
+    "readyForCredit": {
+      "message": "Ensure all mandatory data are verified before handoff",
+      "enabled": false
+    }
+  },
+  "110015": {
+    "id": "110015",
+    "name": "Kavya Reddy",
+    "loanType": "GeoPay Personal Loan",
+    "status": "NEW",
+    "requestedAmount": 212412,
+    "phone": "+91 9881077369",
+    "email": "kavya.reddy@example.com",
+    "missingDocuments": {
+      "title": "Request Missing Documents",
+      "description": "Upload PAN, Aadhaar and latest Salary Slips."
+    },
+    "progressSteps": [
+      {
+        "label": "Lead Created",
+        "status": "completed"
+      },
+      {
+        "label": "First Contact",
+        "status": "pending"
+      },
+      {
+        "label": "Docs Requested",
+        "status": "pending"
+      },
+      {
+        "label": "Docs Verified",
+        "status": "pending"
+      },
+      {
+        "label": "Credit Review",
+        "status": "pending"
+      },
+      {
+        "label": "Approved",
+        "status": "pending"
+      }
+    ],
+    "stats": {
+      "monthlyIncome": 51099,
+      "monthlyIncomeValidated": false,
+      "docsUploaded": 3,
+      "docsTotal": 8,
+      "creditScore": 812,
+      "creditScoreRating": "Excellent",
+      "leadSource": "Google Ads",
+      "leadCreatedDate": "Oct 24, 2025 10:16 AM"
+    },
+    "customerDetails": {
+      "dob": "12 Aug 1993 (32 yrs)",
+      "employmentType": "Salaried - Private Sector",
+      "employerName": "TCS",
+      "currentAddress": "Delhi, India",
+      "panNumber": "ABCDE****F",
+      "bankName": "Axis Bank"
+    },
+    "leadStatusInfo": {
+      "dueIn": "5h 7m",
+      "queuePosition": "#29 in Telecalling",
+      "riskLevel": "Medium Risk",
+      "status": "Contacted",
+      "priority": "Low",
+      "assignedTo": "Amit"
+    },
+    "documents": [
+      {
+        "id": "doc-1",
+        "name": "Selfie image verified",
+        "status": "complete",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-2",
+        "name": "PAN captured and name matched",
+        "status": "pending",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-3",
+        "name": "Aadhaar / KYC verified",
+        "status": "complete",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-4",
+        "name": "Current salary slip verified",
+        "status": "complete",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-5",
+        "name": "Company ID card verified",
+        "status": "pending",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-6",
+        "name": "Previous salary slips reviewed",
+        "status": "complete",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-7",
+        "name": "Bank account and IFSC verified",
+        "status": "pending",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-8",
+        "name": "CIBIL report available",
+        "status": "pending",
+        "actionRequired": false
+      }
+    ],
+    "callWorkspace": {
+      "dispositionOptions": [
+        "Connected - Interested",
+        "Connected - Not Interested",
+        "Not Reachable",
+        "Call Back Later"
+      ],
+      "disposition": "Connected - Interested",
+      "subDispositionOptions": [
+        "Will upload documents today",
+        "Requested callback",
+        "Needs more info"
+      ],
+      "subDisposition": "Will upload documents today",
+      "nextFollowUp": "2025-10-25T14:00",
+      "notes": ""
+    },
+    "applicationReadiness": {
+      "items": [
+        {
+          "label": "PAN captured",
+          "status": "pending"
+        },
+        {
+          "label": "Aadhaar / KYC verified",
+          "status": "complete"
+        },
+        {
+          "label": "Bank details captured",
+          "status": "complete"
+        },
+        {
+          "label": "Income proof available",
+          "status": "complete"
+        },
+        {
+          "label": "CIBIL ready",
+          "status": "pending"
+        },
+        {
+          "label": "Document checklist optional",
+          "status": "complete"
+        }
+      ]
+    },
+    "readyForCredit": {
+      "message": "Ensure all mandatory data are verified before handoff",
+      "enabled": false
+    }
+  },
+  "110016": {
+    "id": "110016",
+    "name": "Deepak Mishra",
+    "loanType": "GeoPay Personal Loan",
+    "status": "APPROVED",
+    "requestedAmount": 293849,
+    "phone": "+91 9882035471",
+    "email": "deepak.mishra@example.com",
+    "missingDocuments": {
+      "title": "Request Missing Documents",
+      "description": "Upload PAN, Aadhaar and latest Salary Slips."
+    },
+    "progressSteps": [
+      {
+        "label": "Lead Created",
+        "status": "completed"
+      },
+      {
+        "label": "First Contact",
+        "status": "completed"
+      },
+      {
+        "label": "Docs Requested",
+        "status": "pending"
+      },
+      {
+        "label": "Docs Verified",
+        "status": "completed"
+      },
+      {
+        "label": "Credit Review",
+        "status": "pending"
+      },
+      {
+        "label": "Approved",
+        "status": "completed"
+      }
+    ],
+    "stats": {
+      "monthlyIncome": 78545,
+      "monthlyIncomeValidated": false,
+      "docsUploaded": 7,
+      "docsTotal": 8,
+      "creditScore": 732,
+      "creditScoreRating": "Good",
+      "leadSource": "Direct Web",
+      "leadCreatedDate": "Oct 24, 2025 10:16 AM"
+    },
+    "customerDetails": {
+      "dob": "12 Aug 1993 (32 yrs)",
+      "employmentType": "Salaried - Private Sector",
+      "employerName": "Infosys",
+      "currentAddress": "Mumbai, India",
+      "panNumber": "ABCDE****F",
+      "bankName": "SBI"
+    },
+    "leadStatusInfo": {
+      "dueIn": "10h 23m",
+      "queuePosition": "#40 in Telecalling",
+      "riskLevel": "Low Risk",
+      "status": "Contacted",
+      "priority": "Low",
+      "assignedTo": "Sneha"
+    },
+    "documents": [
+      {
+        "id": "doc-1",
+        "name": "Selfie image verified",
+        "status": "pending",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-2",
+        "name": "PAN captured and name matched",
+        "status": "pending",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-3",
+        "name": "Aadhaar / KYC verified",
+        "status": "complete",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-4",
+        "name": "Current salary slip verified",
+        "status": "pending",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-5",
+        "name": "Company ID card verified",
+        "status": "pending",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-6",
+        "name": "Previous salary slips reviewed",
+        "status": "complete",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-7",
+        "name": "Bank account and IFSC verified",
+        "status": "complete",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-8",
+        "name": "CIBIL report available",
+        "status": "pending",
+        "actionRequired": false
+      }
+    ],
+    "callWorkspace": {
+      "dispositionOptions": [
+        "Connected - Interested",
+        "Connected - Not Interested",
+        "Not Reachable",
+        "Call Back Later"
+      ],
+      "disposition": "Connected - Interested",
+      "subDispositionOptions": [
+        "Will upload documents today",
+        "Requested callback",
+        "Needs more info"
+      ],
+      "subDisposition": "Will upload documents today",
+      "nextFollowUp": "2025-10-25T14:00",
+      "notes": ""
+    },
+    "applicationReadiness": {
+      "items": [
+        {
+          "label": "PAN captured",
+          "status": "pending"
+        },
+        {
+          "label": "Aadhaar / KYC verified",
+          "status": "complete"
+        },
+        {
+          "label": "Bank details captured",
+          "status": "complete"
+        },
+        {
+          "label": "Income proof available",
+          "status": "complete"
+        },
+        {
+          "label": "CIBIL ready",
+          "status": "pending"
+        },
+        {
+          "label": "Document checklist optional",
+          "status": "complete"
+        }
+      ]
+    },
+    "readyForCredit": {
+      "message": "Ensure all mandatory data are verified before handoff",
+      "enabled": false
+    }
+  },
+  "110017": {
+    "id": "110017",
+    "name": "Meera Joshi",
+    "loanType": "GeoPay Personal Loan",
+    "status": "NEW",
+    "requestedAmount": 105558,
+    "phone": "+91 9890100150",
+    "email": "meera.joshi@example.com",
+    "missingDocuments": {
+      "title": "Request Missing Documents",
+      "description": "Upload PAN, Aadhaar and latest Salary Slips."
+    },
+    "progressSteps": [
+      {
+        "label": "Lead Created",
+        "status": "completed"
+      },
+      {
+        "label": "First Contact",
+        "status": "pending"
+      },
+      {
+        "label": "Docs Requested",
+        "status": "pending"
+      },
+      {
+        "label": "Docs Verified",
+        "status": "pending"
+      },
+      {
+        "label": "Credit Review",
+        "status": "pending"
+      },
+      {
+        "label": "Approved",
+        "status": "pending"
+      }
+    ],
+    "stats": {
+      "monthlyIncome": 80906,
+      "monthlyIncomeValidated": false,
+      "docsUploaded": 7,
+      "docsTotal": 8,
+      "creditScore": 621,
+      "creditScoreRating": "Fair",
+      "leadSource": "Google Ads",
+      "leadCreatedDate": "Oct 24, 2025 10:16 AM"
+    },
+    "customerDetails": {
+      "dob": "12 Aug 1993 (32 yrs)",
+      "employmentType": "Salaried - Private Sector",
+      "employerName": "HCL",
+      "currentAddress": "Pune, India",
+      "panNumber": "ABCDE****F",
+      "bankName": "HDFC Bank"
+    },
+    "leadStatusInfo": {
+      "dueIn": "1h 23m",
+      "queuePosition": "#13 in Telecalling",
+      "riskLevel": "Medium Risk",
+      "status": "Follow Up",
+      "priority": "Low",
+      "assignedTo": "Sneha"
+    },
+    "documents": [
+      {
+        "id": "doc-1",
+        "name": "Selfie image verified",
+        "status": "pending",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-2",
+        "name": "PAN captured and name matched",
+        "status": "pending",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-3",
+        "name": "Aadhaar / KYC verified",
+        "status": "complete",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-4",
+        "name": "Current salary slip verified",
+        "status": "complete",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-5",
+        "name": "Company ID card verified",
+        "status": "pending",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-6",
+        "name": "Previous salary slips reviewed",
+        "status": "pending",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-7",
+        "name": "Bank account and IFSC verified",
+        "status": "complete",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-8",
+        "name": "CIBIL report available",
+        "status": "complete",
+        "actionRequired": false
+      }
+    ],
+    "callWorkspace": {
+      "dispositionOptions": [
+        "Connected - Interested",
+        "Connected - Not Interested",
+        "Not Reachable",
+        "Call Back Later"
+      ],
+      "disposition": "Connected - Interested",
+      "subDispositionOptions": [
+        "Will upload documents today",
+        "Requested callback",
+        "Needs more info"
+      ],
+      "subDisposition": "Will upload documents today",
+      "nextFollowUp": "2025-10-25T14:00",
+      "notes": ""
+    },
+    "applicationReadiness": {
+      "items": [
+        {
+          "label": "PAN captured",
+          "status": "complete"
+        },
+        {
+          "label": "Aadhaar / KYC verified",
+          "status": "pending"
+        },
+        {
+          "label": "Bank details captured",
+          "status": "complete"
+        },
+        {
+          "label": "Income proof available",
+          "status": "pending"
+        },
+        {
+          "label": "CIBIL ready",
+          "status": "pending"
+        },
+        {
+          "label": "Document checklist optional",
+          "status": "complete"
+        }
+      ]
+    },
+    "readyForCredit": {
+      "message": "Ensure all mandatory data are verified before handoff",
+      "enabled": true
+    }
+  },
+  "110018": {
+    "id": "110018",
+    "name": "Sahil Khan",
+    "loanType": "GeoPay Personal Loan",
+    "status": "REJECTED",
+    "requestedAmount": 294896,
+    "phone": "+91 9872592247",
+    "email": "sahil.khan@example.com",
+    "missingDocuments": {
+      "title": "Request Missing Documents",
+      "description": "Upload PAN, Aadhaar and latest Salary Slips."
+    },
+    "progressSteps": [
+      {
+        "label": "Lead Created",
+        "status": "completed"
+      },
+      {
+        "label": "First Contact",
+        "status": "completed"
+      },
+      {
+        "label": "Docs Requested",
+        "status": "pending"
+      },
+      {
+        "label": "Docs Verified",
+        "status": "pending"
+      },
+      {
+        "label": "Credit Review",
+        "status": "pending"
+      },
+      {
+        "label": "Approved",
+        "status": "pending"
+      }
+    ],
+    "stats": {
+      "monthlyIncome": 93140,
+      "monthlyIncomeValidated": true,
+      "docsUploaded": 1,
+      "docsTotal": 8,
+      "creditScore": 640,
+      "creditScoreRating": "Fair",
+      "leadSource": "Referral",
+      "leadCreatedDate": "Oct 24, 2025 10:16 AM"
+    },
+    "customerDetails": {
+      "dob": "12 Aug 1993 (32 yrs)",
+      "employmentType": "Salaried - Private Sector",
+      "employerName": "Cognizant",
+      "currentAddress": "Hyderabad, India",
+      "panNumber": "ABCDE****F",
+      "bankName": "ICICI Bank"
+    },
+    "leadStatusInfo": {
+      "dueIn": "6h 1m",
+      "queuePosition": "#35 in Telecalling",
+      "riskLevel": "Low Risk",
+      "status": "Contacted",
+      "priority": "Medium",
+      "assignedTo": "Priya"
+    },
+    "documents": [
+      {
+        "id": "doc-1",
+        "name": "Selfie image verified",
+        "status": "pending",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-2",
+        "name": "PAN captured and name matched",
+        "status": "pending",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-3",
+        "name": "Aadhaar / KYC verified",
+        "status": "pending",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-4",
+        "name": "Current salary slip verified",
+        "status": "pending",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-5",
+        "name": "Company ID card verified",
+        "status": "pending",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-6",
+        "name": "Previous salary slips reviewed",
+        "status": "pending",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-7",
+        "name": "Bank account and IFSC verified",
+        "status": "complete",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-8",
+        "name": "CIBIL report available",
+        "status": "pending",
+        "actionRequired": true
+      }
+    ],
+    "callWorkspace": {
+      "dispositionOptions": [
+        "Connected - Interested",
+        "Connected - Not Interested",
+        "Not Reachable",
+        "Call Back Later"
+      ],
+      "disposition": "Connected - Interested",
+      "subDispositionOptions": [
+        "Will upload documents today",
+        "Requested callback",
+        "Needs more info"
+      ],
+      "subDisposition": "Will upload documents today",
+      "nextFollowUp": "2025-10-25T14:00",
+      "notes": ""
+    },
+    "applicationReadiness": {
+      "items": [
+        {
+          "label": "PAN captured",
+          "status": "pending"
+        },
+        {
+          "label": "Aadhaar / KYC verified",
+          "status": "complete"
+        },
+        {
+          "label": "Bank details captured",
+          "status": "complete"
+        },
+        {
+          "label": "Income proof available",
+          "status": "pending"
+        },
+        {
+          "label": "CIBIL ready",
+          "status": "pending"
+        },
+        {
+          "label": "Document checklist optional",
+          "status": "complete"
+        }
+      ]
+    },
+    "readyForCredit": {
+      "message": "Ensure all mandatory data are verified before handoff",
+      "enabled": true
+    }
+  },
+  "110019": {
+    "id": "110019",
+    "name": "Riya Bose",
+    "loanType": "GeoPay Personal Loan",
+    "status": "REJECTED",
+    "requestedAmount": 411749,
+    "phone": "+91 9888428370",
+    "email": "riya.bose@example.com",
+    "missingDocuments": {
+      "title": "Request Missing Documents",
+      "description": "Upload PAN, Aadhaar and latest Salary Slips."
+    },
+    "progressSteps": [
+      {
+        "label": "Lead Created",
+        "status": "completed"
+      },
+      {
+        "label": "First Contact",
+        "status": "completed"
+      },
+      {
+        "label": "Docs Requested",
+        "status": "pending"
+      },
+      {
+        "label": "Docs Verified",
+        "status": "pending"
+      },
+      {
+        "label": "Credit Review",
+        "status": "pending"
+      },
+      {
+        "label": "Approved",
+        "status": "pending"
+      }
+    ],
+    "stats": {
+      "monthlyIncome": 81796,
+      "monthlyIncomeValidated": false,
+      "docsUploaded": 4,
+      "docsTotal": 8,
+      "creditScore": 756,
+      "creditScoreRating": "Good",
+      "leadSource": "Google Ads",
+      "leadCreatedDate": "Oct 24, 2025 10:16 AM"
+    },
+    "customerDetails": {
+      "dob": "12 Aug 1993 (32 yrs)",
+      "employmentType": "Salaried - Private Sector",
+      "employerName": "Cognizant",
+      "currentAddress": "Chennai, India",
+      "panNumber": "ABCDE****F",
+      "bankName": "SBI"
+    },
+    "leadStatusInfo": {
+      "dueIn": "14h 37m",
+      "queuePosition": "#8 in Telecalling",
+      "riskLevel": "High Risk",
+      "status": "Contacted",
+      "priority": "High",
+      "assignedTo": "Rahul"
+    },
+    "documents": [
+      {
+        "id": "doc-1",
+        "name": "Selfie image verified",
+        "status": "complete",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-2",
+        "name": "PAN captured and name matched",
+        "status": "complete",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-3",
+        "name": "Aadhaar / KYC verified",
+        "status": "complete",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-4",
+        "name": "Current salary slip verified",
+        "status": "pending",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-5",
+        "name": "Company ID card verified",
+        "status": "complete",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-6",
+        "name": "Previous salary slips reviewed",
+        "status": "complete",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-7",
+        "name": "Bank account and IFSC verified",
+        "status": "pending",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-8",
+        "name": "CIBIL report available",
+        "status": "pending",
+        "actionRequired": false
+      }
+    ],
+    "callWorkspace": {
+      "dispositionOptions": [
+        "Connected - Interested",
+        "Connected - Not Interested",
+        "Not Reachable",
+        "Call Back Later"
+      ],
+      "disposition": "Connected - Interested",
+      "subDispositionOptions": [
+        "Will upload documents today",
+        "Requested callback",
+        "Needs more info"
+      ],
+      "subDisposition": "Will upload documents today",
+      "nextFollowUp": "2025-10-25T14:00",
+      "notes": ""
+    },
+    "applicationReadiness": {
+      "items": [
+        {
+          "label": "PAN captured",
+          "status": "complete"
+        },
+        {
+          "label": "Aadhaar / KYC verified",
+          "status": "complete"
+        },
+        {
+          "label": "Bank details captured",
+          "status": "complete"
+        },
+        {
+          "label": "Income proof available",
+          "status": "pending"
+        },
+        {
+          "label": "CIBIL ready",
+          "status": "pending"
+        },
+        {
+          "label": "Document checklist optional",
+          "status": "complete"
+        }
+      ]
+    },
+    "readyForCredit": {
+      "message": "Ensure all mandatory data are verified before handoff",
+      "enabled": false
+    }
+  },
+  "110020": {
+    "id": "110020",
+    "name": "Manish Soni",
+    "loanType": "GeoPay Personal Loan",
+    "status": "UNDER_REVIEW",
+    "requestedAmount": 216691,
+    "phone": "+91 9843567089",
+    "email": "manish.soni@example.com",
+    "missingDocuments": {
+      "title": "Request Missing Documents",
+      "description": "Upload PAN, Aadhaar and latest Salary Slips."
+    },
+    "progressSteps": [
+      {
+        "label": "Lead Created",
+        "status": "completed"
+      },
+      {
+        "label": "First Contact",
+        "status": "completed"
+      },
+      {
+        "label": "Docs Requested",
+        "status": "active"
+      },
+      {
+        "label": "Docs Verified",
+        "status": "pending"
+      },
+      {
+        "label": "Credit Review",
+        "status": "active"
+      },
+      {
+        "label": "Approved",
+        "status": "pending"
+      }
+    ],
+    "stats": {
+      "monthlyIncome": 90096,
+      "monthlyIncomeValidated": true,
+      "docsUploaded": 7,
+      "docsTotal": 8,
+      "creditScore": 753,
+      "creditScoreRating": "Good",
+      "leadSource": "Facebook",
+      "leadCreatedDate": "Oct 24, 2025 10:16 AM"
+    },
+    "customerDetails": {
+      "dob": "12 Aug 1993 (32 yrs)",
+      "employmentType": "Salaried - Private Sector",
+      "employerName": "Infosys",
+      "currentAddress": "Pune, India",
+      "panNumber": "ABCDE****F",
+      "bankName": "Axis Bank"
+    },
+    "leadStatusInfo": {
+      "dueIn": "4h 26m",
+      "queuePosition": "#25 in Telecalling",
+      "riskLevel": "High Risk",
+      "status": "Follow Up",
+      "priority": "Medium",
+      "assignedTo": "Priya"
+    },
+    "documents": [
+      {
+        "id": "doc-1",
+        "name": "Selfie image verified",
+        "status": "pending",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-2",
+        "name": "PAN captured and name matched",
+        "status": "pending",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-3",
+        "name": "Aadhaar / KYC verified",
+        "status": "pending",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-4",
+        "name": "Current salary slip verified",
+        "status": "pending",
+        "actionRequired": true
+      },
+      {
+        "id": "doc-5",
+        "name": "Company ID card verified",
+        "status": "complete",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-6",
+        "name": "Previous salary slips reviewed",
+        "status": "complete",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-7",
+        "name": "Bank account and IFSC verified",
+        "status": "pending",
+        "actionRequired": false
+      },
+      {
+        "id": "doc-8",
+        "name": "CIBIL report available",
+        "status": "complete",
+        "actionRequired": true
+      }
+    ],
+    "callWorkspace": {
+      "dispositionOptions": [
+        "Connected - Interested",
+        "Connected - Not Interested",
+        "Not Reachable",
+        "Call Back Later"
+      ],
+      "disposition": "Connected - Interested",
+      "subDispositionOptions": [
+        "Will upload documents today",
+        "Requested callback",
+        "Needs more info"
+      ],
+      "subDisposition": "Will upload documents today",
+      "nextFollowUp": "2025-10-25T14:00",
+      "notes": ""
+    },
+    "applicationReadiness": {
+      "items": [
+        {
+          "label": "PAN captured",
+          "status": "complete"
+        },
+        {
+          "label": "Aadhaar / KYC verified",
+          "status": "complete"
+        },
+        {
+          "label": "Bank details captured",
+          "status": "complete"
+        },
+        {
+          "label": "Income proof available",
+          "status": "pending"
+        },
+        {
+          "label": "CIBIL ready",
+          "status": "complete"
+        },
+        {
+          "label": "Document checklist optional",
+          "status": "complete"
+        }
+      ]
+    },
+    "readyForCredit": {
+      "message": "Ensure all mandatory data are verified before handoff",
+      "enabled": false
+    }
+  }
+}

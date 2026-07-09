@@ -3,7 +3,7 @@ import PropTypes from "prop-types";
 import { getInitials, nameToHue } from "../../utils/leadStats";
 
 /**
- * Avatar â€” displays 2-letter initials inside a circle.
+ * Avatar displays 2-letter initials inside a circle.
  * The background colour is deterministically derived from the name
  * so the same person always gets the same colour.
  *

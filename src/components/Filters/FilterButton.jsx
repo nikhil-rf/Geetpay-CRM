@@ -2,7 +2,7 @@
 import { SlidersHorizontal } from "lucide-react";
 
 /**
- * FilterButton â€” opens a filter panel/dropdown (stub for future implementation).
+ * FilterButton  opens a filter panel/dropdown (stub for future implementation).
  * Currently renders a styled accessible button.
  */
 export default function FilterButton() {

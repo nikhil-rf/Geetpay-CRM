@@ -2,7 +2,7 @@
 import PropTypes from "prop-types";
 
 /**
- * IconButton â€” an accessible icon-only button with a hover ring.
+ * IconButton  an accessible icon-only button with a hover ring.
  * Always pass an `aria-label` for screen-reader support.
  */
 export default function IconButton({

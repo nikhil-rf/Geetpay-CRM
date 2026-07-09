@@ -3,7 +3,7 @@ import PropTypes from "prop-types";
 import { Phone, Wifi, Clock, TrendingUp } from "lucide-react";
 
 /**
- * MetricTile â€” one of the 4 small stat tiles inside ProductivityCard.
+ * MetricTile  one of the 4 small stat tiles inside ProductivityCard.
  */
 function MetricTile({ label, value, sub, icon: Icon, iconColor }) {
   return (
@@ -35,7 +35,7 @@ MetricTile.propTypes = {
 };
 
 /**
- * ProductivityCard â€” "Productivity Pulse" card with 4 metric tiles.
+ * ProductivityCard  "Productivity Pulse" card with 4 metric tiles.
  *
  * @param {Object} pulse - result of getProductivityPulse()
  */

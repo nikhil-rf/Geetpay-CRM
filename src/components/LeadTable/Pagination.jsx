@@ -3,7 +3,7 @@ import PropTypes from "prop-types";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 
 /**
- * Pagination â€” "Previous | 1 | 2 | â€¦ | Next" with entry count summary.
+ * Pagination "Previous | 1 | 2 | â€¦ | Next" with entry count summary.
  *
  * @param {number}   currentPage  - 1-indexed
  * @param {number}   totalPages

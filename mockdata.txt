@@ -65,12 +65,6 @@
               }
             },
 
-            "source": {
-              "name": "GeetPay",
-              "campaign": "July Campaign",
-              "medium": "Website"
-            },
-
             "loan": {
               "loanAmount": 80000,
               "loanType": "Payday Loan",

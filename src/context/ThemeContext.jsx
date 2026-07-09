@@ -1,5 +1,5 @@
 ﻿/**
- * ThemeContext â€” provides dark/light mode state to the entire app.
+ * ThemeContext  provides dark/light mode state to the entire app.
  *
  * Strategy:
  *  - On mount, reads the saved preference from localStorage (key: "theme").
@@ -52,7 +52,7 @@ export function ThemeProvider({ children }) {
 }
 
 /**
- * useTheme â€” consume theme context anywhere in the tree.
+ * useTheme  consume theme context anywhere in the tree.
  * @returns {{ theme: "dark"|"light", toggleTheme: Function }}
  */
 export function useTheme() {
